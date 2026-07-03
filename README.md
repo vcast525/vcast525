@@ -8,58 +8,73 @@ I enjoy building enterprise-inspired software that automates workflows, transfor
 
 # 🚀 Featured Technologies
 
-🐍 Languages
+## 🐍 Languages
 
-• Python
-• SQL
-• JavaScript
+- Python
+- SQL
+- JavaScript
 
-⚙️ Frameworks & Development
+---
 
-• Streamlit
-• React
-• Angular
+## ⚙️ Application Development
 
-🔌 API Development
+- Streamlit
+- React
+- Angular
 
-• FastAPI
-• Swagger UI
+---
 
-☁️ Cloud & DevOps
+## 🔌 API Development
 
-• Azure
-• Git
-• GitHub
+- FastAPI
+- Swagger UI
 
+---
 
-🏢 Enterprise Platforms
+## ☁️ Cloud & DevOps
 
-• Jira
-• Confluence
-• ServiceNow
-• Azure DevOps
+- Azure
+- Git
+- GitHub
 
-🗄️ Database Tools
+---
 
-• DBeaver
+## 🏢 Enterprise Platforms
 
-📊 Business Intelligence & Reporting
+- Jira
+- Confluence
+- ServiceNow
+- Azure DevOps
 
-• Power BI
-• Tableau
-• MicroStrategy
-• Cognos Analytics
-• Qlik
+---
 
-🗄️ Data Integration & Automation
+## 🗄️ Database Tools
 
-• Alteryx
-• KNIME
-• Pandas
+- DBeaver
 
-🖼️ Image Processing
+---
 
-• Pillow
+## 📊 Business Intelligence & Reporting
+
+- Power BI
+- Tableau
+- MicroStrategy
+- Cognos Analytics
+- Qlik
+
+---
+
+## 🔄 Data Integration & Automation
+
+- Alteryx
+- KNIME
+- Pandas
+
+---
+
+## 🖼️ Image Processing
+
+- Pillow
 
 ---
 
