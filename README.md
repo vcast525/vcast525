@@ -1,16 +1,56 @@
-## Hi there 👋
+# 👋 Hi, I'm Vincent Castillo
 
-<!--
-**vcast525/vcast525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer specializing in Python, automation, data engineering, and enterprise application development.
 
-Here are some ideas to get you started:
+I enjoy building enterprise-inspired software that automates workflows, transforms data, and solves real-world business problems through modern software engineering practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# 🚀 Featured Technologies
+
+- Python
+- FastAPI
+- Streamlit
+- SQL
+- Git
+- GitHub
+- Pandas
+- Pillow
+- Azure
+- Tableau
+- Power BI
+
+---
+
+# 🏆 Featured Portfolio Projects
+
+- 🏆 Academy Awards Poster Automation Engine
+- 📊 Enterprise Reporting Automation Engine
+- 📋 Project Management Portal
+- 🚀 Enterprise Deployment CI/CD Dashboard
+- 📈 Enterprise KPI Dashboard
+- 🤖 More enterprise software projects currently in development...
+
+---
+
+# 🎯 Currently Building
+
+I'm currently building an enterprise software engineering portfolio consisting of automation, analytics, AI, data engineering, and full-stack application projects.
+
+---
+
+# 🌱 Currently Learning
+
+- React
+- Angular
+- JavaScript
+- CSS
+- Cloud Development
+- AI-Assisted Software Engineering
+
+---
+
+# 📫 Connect With Me
+
+- LinkedIn
+- GitHub
