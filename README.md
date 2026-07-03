@@ -8,17 +8,58 @@ I enjoy building enterprise-inspired software that automates workflows, transfor
 
 # 🚀 Featured Technologies
 
-- Python
-- FastAPI
-- Streamlit
-- SQL
-- Git
-- GitHub
-- Pandas
-- Pillow
-- Azure
-- Tableau
-- Power BI
+🐍 Languages
+
+• Python
+• SQL
+• JavaScript
+
+⚙️ Frameworks & Development
+
+• Streamlit
+• React
+• Angular
+
+🔌 API Development
+
+• FastAPI
+• Swagger UI
+
+☁️ Cloud & DevOps
+
+• Azure
+• Git
+• GitHub
+
+
+🏢 Enterprise Platforms
+
+• Jira
+• Confluence
+• ServiceNow
+• Azure DevOps
+
+🗄️ Database Tools
+
+• DBeaver
+
+📊 Business Intelligence & Reporting
+
+• Power BI
+• Tableau
+• MicroStrategy
+• Cognos Analytics
+• Qlik
+
+🗄️ Data Integration & Automation
+
+• Alteryx
+• KNIME
+• Pandas
+
+🖼️ Image Processing
+
+• Pillow
 
 ---
 
