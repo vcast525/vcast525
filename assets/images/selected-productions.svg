@@ -1,0 +1,969 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="1200"
+    height="900"
+    viewBox="0 0 1200 900"
+    role="img"
+    aria-labelledby="title description"
+>
+    <title id="title">
+        Selected Productions — Vincent Castillo Software Engineering Portfolio
+    </title>
+
+    <desc id="description">
+        Six cinematic project cards linking to Vincent Castillo's enterprise software engineering,
+        automation, API, distributed systems, and cloud-native repositories.
+    </desc>
+
+    <defs>
+        <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#11131A" />
+            <stop offset="55%" stop-color="#0D0F15" />
+            <stop offset="100%" stop-color="#090A0E" />
+        </linearGradient>
+
+        <radialGradient id="centerGlow" cx="50%" cy="45%" r="70%">
+            <stop offset="0%" stop-color="#1B2230" stop-opacity="0.70" />
+            <stop offset="55%" stop-color="#111722" stop-opacity="0.20" />
+            <stop offset="100%" stop-color="#090A0E" stop-opacity="0" />
+        </radialGradient>
+
+        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#98701E" />
+            <stop offset="30%" stop-color="#D7AE43" />
+            <stop offset="50%" stop-color="#F4DE82" />
+            <stop offset="70%" stop-color="#D7AE43" />
+            <stop offset="100%" stop-color="#98701E" />
+        </linearGradient>
+
+        <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#146B82" />
+            <stop offset="50%" stop-color="#4ED8F0" />
+            <stop offset="100%" stop-color="#146B82" />
+        </linearGradient>
+
+        <linearGradient id="violetGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#56457A" />
+            <stop offset="50%" stop-color="#B9A4F5" />
+            <stop offset="100%" stop-color="#56457A" />
+        </linearGradient>
+
+        <linearGradient id="steelBlueGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3F6078" />
+            <stop offset="50%" stop-color="#8FB7D0" />
+            <stop offset="100%" stop-color="#3F6078" />
+        </linearGradient>
+
+        <linearGradient id="emeraldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#1D5A4A" />
+            <stop offset="50%" stop-color="#65D8B3" />
+            <stop offset="100%" stop-color="#1D5A4A" />
+        </linearGradient>
+
+        <linearGradient id="amberGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#77501B" />
+            <stop offset="50%" stop-color="#E0AA4D" />
+            <stop offset="100%" stop-color="#77501B" />
+        </linearGradient>
+
+        <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#171B25" />
+            <stop offset="100%" stop-color="#10131A" />
+        </linearGradient>
+
+        <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+            <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow
+                dx="0"
+                dy="9"
+                stdDeviation="11"
+                flood-color="#000000"
+                flood-opacity="0.58"
+            />
+        </filter>
+    </defs>
+
+    <!-- ====================================================== -->
+    <!-- BACKGROUND -->
+    <!-- ====================================================== -->
+
+    <rect width="1200" height="900" fill="url(#backgroundGradient)" />
+    <rect width="1200" height="900" fill="url(#centerGlow)" />
+
+    <rect x="0" y="0" width="1200" height="12" fill="#430811" />
+    <rect x="0" y="888" width="1200" height="12" fill="#430811" />
+
+    <rect
+        x="36"
+        y="34"
+        width="1128"
+        height="832"
+        rx="8"
+        fill="none"
+        stroke="#272C38"
+        stroke-width="3"
+    />
+
+    <rect
+        x="54"
+        y="52"
+        width="1092"
+        height="796"
+        rx="4"
+        fill="none"
+        stroke="#1C202A"
+        stroke-width="2"
+    />
+
+    <!-- ====================================================== -->
+    <!-- SECTION TITLE -->
+    <!-- ====================================================== -->
+
+    <text
+        x="600"
+        y="94"
+        text-anchor="middle"
+        fill="#A7ACBA"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="15"
+        font-weight="600"
+        letter-spacing="8"
+    >
+        ACT IV
+    </text>
+
+    <text
+        x="600"
+        y="140"
+        text-anchor="middle"
+        fill="url(#goldGradient)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="34"
+        font-weight="700"
+        letter-spacing="6"
+    >
+        SELECTED PRODUCTIONS
+    </text>
+
+    <text
+        x="600"
+        y="176"
+        text-anchor="middle"
+        fill="#D7D9E0"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="500"
+        letter-spacing="4"
+    >
+        SOFTWARE • AUTOMATION • APIs • DISTRIBUTED SYSTEMS
+    </text>
+
+    <g fill="none" stroke="#4B5260" stroke-width="2">
+        <path d="M430 205 H565" />
+        <path d="M635 205 H770" />
+    </g>
+
+    <polygon
+        points="600,197 608,205 600,213 592,205"
+        fill="#C9A84E"
+        opacity="0.85"
+    />
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #6 — ACADEMY AWARDS POSTER AUTOMATION -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/academy-awards-poster-automation-engine"
+        xlink:href="https://github.com/vcast525/academy-awards-poster-automation-engine"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Academy Awards Poster Automation Engine repository"
+    >
+        <title>Open Academy Awards Poster Automation Engine</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="84"
+                    y="238"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#6B4F24"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="84"
+                    y="238"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#goldGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(124 286)"
+                stroke="#E0B94F"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <circle cx="0" cy="0" r="22" />
+                <circle cx="0" cy="0" r="5" fill="#E0B94F" />
+                <circle cx="0" cy="-12" r="4" />
+                <circle cx="11" cy="-4" r="4" />
+                <circle cx="7" cy="10" r="4" />
+                <circle cx="-7" cy="10" r="4" />
+                <circle cx="-11" cy="-4" r="4" />
+            </g>
+
+            <text
+                x="160"
+                y="278"
+                fill="#D6B756"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #6
+            </text>
+
+            <text
+                x="244"
+                y="337"
+                text-anchor="middle"
+                fill="#F1D77A"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="20"
+                font-weight="700"
+                letter-spacing="1"
+            >
+                ACADEMY AWARDS
+            </text>
+
+            <text
+                x="244"
+                y="369"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="18"
+                font-weight="700"
+                letter-spacing="0.8"
+            >
+                POSTER AUTOMATION
+            </text>
+
+            <line x1="112" y1="396" x2="376" y2="396" stroke="#4A3A22" stroke-width="2" />
+
+            <text
+                x="112"
+                y="425"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Automated digital-media production
+            </text>
+
+            <text
+                x="112"
+                y="449"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                and image-processing engine.
+            </text>
+
+            <text
+                x="112"
+                y="481"
+                fill="#D6B756"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="2"
+            >
+                PYTHON • PILLOW
+            </text>
+        </g>
+    </a>
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #5 — ENTERPRISE DEPLOYMENT & CI/CD -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/enterprise-deployment-cicd-dashboard"
+        xlink:href="https://github.com/vcast525/enterprise-deployment-cicd-dashboard"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Enterprise Deployment and CI/CD Dashboard repository"
+    >
+        <title>Open Enterprise Deployment and CI/CD Dashboard</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="440"
+                    y="238"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#594B79"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="440"
+                    y="238"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#violetGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(480 286)"
+                stroke="#B9A4F5"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <rect x="-21" y="-16" width="42" height="32" rx="4" />
+                <path d="M-13 -6 H13" />
+                <path d="M-13 2 H5" />
+                <path d="M-13 10 H10" />
+                <path d="M-7 23 H7" />
+                <path d="M0 16 V23" />
+            </g>
+
+            <text
+                x="516"
+                y="278"
+                fill="#C7B7FA"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #5
+            </text>
+
+            <text
+                x="600"
+                y="331"
+                text-anchor="middle"
+                fill="#C7B7FA"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="17"
+                font-weight="700"
+                letter-spacing="0.5"
+            >
+                ENTERPRISE DEPLOYMENT
+            </text>
+
+            <text
+                x="600"
+                y="360"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="18"
+                font-weight="700"
+                letter-spacing="0.6"
+            >
+                &amp; CI/CD DASHBOARD
+            </text>
+
+            <line x1="468" y1="396" x2="732" y2="396" stroke="#443B59" stroke-width="2" />
+
+            <text
+                x="468"
+                y="425"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Full-stack deployment readiness,
+            </text>
+
+            <text
+                x="468"
+                y="449"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                release risk, and KPI platform.
+            </text>
+
+            <text
+                x="468"
+                y="481"
+                fill="#C7B7FA"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="11"
+                font-weight="700"
+                letter-spacing="1.4"
+            >
+                REACT • FASTAPI • SQLITE
+            </text>
+        </g>
+    </a>
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #9 — DISTRIBUTED WEB INTELLIGENCE -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/distributed-web-intelligence-search"
+        xlink:href="https://github.com/vcast525/distributed-web-intelligence-search"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Distributed Web Intelligence Search repository"
+    >
+        <title>Open Distributed Web Intelligence Search</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="796"
+                    y="238"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#2C5360"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="796"
+                    y="238"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#cyanGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(836 286)"
+                stroke="#4ED8F0"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <circle cx="-16" cy="-10" r="6" />
+                <circle cx="17" cy="-12" r="6" />
+                <circle cx="-4" cy="16" r="6" />
+                <path d="M-10 -6 L-6 10" />
+                <path d="M11 -8 L1 11" />
+                <path d="M-10 -10 H11" />
+            </g>
+
+            <text
+                x="872"
+                y="278"
+                fill="#72E4F4"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #9
+            </text>
+
+            <text
+                x="956"
+                y="337"
+                text-anchor="middle"
+                fill="#7CE8F6"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="19"
+                font-weight="700"
+                letter-spacing="0.7"
+            >
+                DISTRIBUTED WEB
+            </text>
+
+            <text
+                x="956"
+                y="369"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="17"
+                font-weight="700"
+                letter-spacing="0.4"
+            >
+                INTELLIGENCE SEARCH
+            </text>
+
+            <line x1="824" y1="396" x2="1088" y2="396" stroke="#31505A" stroke-width="2" />
+
+            <text
+                x="824"
+                y="425"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Distributed crawling, indexing,
+            </text>
+
+            <text
+                x="824"
+                y="449"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                search, and retrieval platform.
+            </text>
+
+            <text
+                x="956"
+                y="481"
+                text-anchor="middle"
+                fill="#72E4F4"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="9.5"
+                font-weight="700"
+                letter-spacing="0.7"
+            >
+                FASTAPI • REDIS • CELERY • ELASTICSEARCH
+            </text>
+        </g>
+    </a>
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #7 — ENTERPRISE REPORTING AUTOMATION -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/enterprise-reporting-automation-engine"
+        xlink:href="https://github.com/vcast525/enterprise-reporting-automation-engine"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Enterprise Reporting Automation Engine repository"
+    >
+        <title>Open Enterprise Reporting Automation Engine</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="84"
+                    y="542"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#3F665A"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="84"
+                    y="542"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#emeraldGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(124 590)"
+                stroke="#65D8B3"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <rect x="-19" y="-18" width="38" height="36" rx="4" />
+                <path d="M-11 10 V0" />
+                <path d="M0 10 V-8" />
+                <path d="M11 10 V-14" />
+                <path d="M-14 15 H14" />
+            </g>
+
+            <text
+                x="160"
+                y="582"
+                fill="#76DDBC"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #7
+            </text>
+
+            <text
+                x="244"
+                y="641"
+                text-anchor="middle"
+                fill="#76DDBC"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="17"
+                font-weight="700"
+                letter-spacing="0.5"
+            >
+                ENTERPRISE REPORTING
+            </text>
+
+            <text
+                x="244"
+                y="673"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="18"
+                font-weight="700"
+                letter-spacing="0.6"
+            >
+                AUTOMATION ENGINE
+            </text>
+
+            <line x1="112" y1="700" x2="376" y2="700" stroke="#36564D" stroke-width="2" />
+
+            <text
+                x="112"
+                y="729"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Modular ETL, data validation,
+            </text>
+
+            <text
+                x="112"
+                y="753"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                transformation, and reporting.
+            </text>
+
+            <text
+                x="244"
+                y="785"
+                text-anchor="middle"
+                fill="#76DDBC"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="10.5"
+                font-weight="700"
+                letter-spacing="1.1"
+            >
+                PYTHON • PANDAS • OPENPYXL
+            </text>
+        </g>
+    </a>
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #8 — RISK CONTROL API PLATFORM -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/risk-control-api-platform"
+        xlink:href="https://github.com/vcast525/risk-control-api-platform"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Risk Control API Platform repository"
+    >
+        <title>Open Risk Control API Platform</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="440"
+                    y="542"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#415C70"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="440"
+                    y="542"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#steelBlueGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(480 590)"
+                stroke="#8FB7D0"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <path d="M0 -24 L20 -16 V0 C20 13 11 22 0 27 C-11 22 -20 13 -20 0 V-16 Z" />
+                <path d="M-8 1 L-2 7 L10 -7" />
+            </g>
+
+            <text
+                x="516"
+                y="582"
+                fill="#A8C9DD"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #8
+            </text>
+
+            <text
+                x="600"
+                y="641"
+                text-anchor="middle"
+                fill="#A8C9DD"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="21"
+                font-weight="700"
+                letter-spacing="1"
+            >
+                RISK CONTROL
+            </text>
+
+            <text
+                x="600"
+                y="673"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="19"
+                font-weight="700"
+                letter-spacing="0.8"
+            >
+                API PLATFORM
+            </text>
+
+            <line x1="468" y1="700" x2="732" y2="700" stroke="#415C70" stroke-width="2" />
+
+            <text
+                x="468"
+                y="729"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Secure REST API for controls,
+            </text>
+
+            <text
+                x="468"
+                y="753"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                assessments, issues, and remediation.
+            </text>
+
+            <text
+                x="600"
+                y="785"
+                text-anchor="middle"
+                fill="#A8C9DD"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="10.5"
+                font-weight="700"
+                letter-spacing="1"
+            >
+                FASTAPI • JWT • RBAC • SQLITE
+            </text>
+        </g>
+    </a>
+
+    <!-- ====================================================== -->
+    <!-- PROJECT #10 — NEXUS CLOUD-NATIVE MICROSERVICES -->
+    <!-- ====================================================== -->
+
+    <a
+        href="https://github.com/vcast525/nexus-cloud-native-microservices-platform"
+        xlink:href="https://github.com/vcast525/nexus-cloud-native-microservices-platform"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Nexus Cloud-Native Microservices Platform repository"
+    >
+        <title>Open Nexus Cloud-Native Microservices Platform</title>
+
+        <g style="cursor: pointer;">
+            <g filter="url(#cardShadow)">
+                <rect
+                    x="796"
+                    y="542"
+                    width="320"
+                    height="270"
+                    rx="12"
+                    fill="url(#cardGradient)"
+                    stroke="#77501B"
+                    stroke-width="2"
+                />
+
+                <rect
+                    x="796"
+                    y="542"
+                    width="320"
+                    height="9"
+                    rx="5"
+                    fill="url(#amberGradient)"
+                />
+            </g>
+
+            <g
+                transform="translate(836 590)"
+                stroke="#E0AA4D"
+                fill="none"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                filter="url(#softGlow)"
+            >
+                <circle cx="0" cy="0" r="7" fill="#E0AA4D" />
+                <circle cx="-20" cy="-16" r="6" />
+                <circle cx="20" cy="-16" r="6" />
+                <circle cx="-20" cy="18" r="6" />
+                <circle cx="20" cy="18" r="6" />
+                <path d="M-6 -5 L-15 -12" />
+                <path d="M6 -5 L15 -12" />
+                <path d="M-6 5 L-15 14" />
+                <path d="M6 5 L15 14" />
+            </g>
+
+            <text
+                x="872"
+                y="582"
+                fill="#E4B65F"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="12"
+                font-weight="700"
+                letter-spacing="3"
+            >
+                PROJECT #10
+            </text>
+
+            <text
+                x="956"
+                y="628"
+                text-anchor="middle"
+                fill="#E4B65F"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="22"
+                font-weight="700"
+                letter-spacing="1.5"
+            >
+                NEXUS
+            </text>
+
+            <text
+                x="956"
+                y="657"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="16"
+                font-weight="700"
+                letter-spacing="0.5"
+            >
+                CLOUD-NATIVE
+            </text>
+
+            <text
+                x="956"
+                y="681"
+                text-anchor="middle"
+                fill="#FFFFFF"
+                font-family="Georgia, 'Times New Roman', serif"
+                font-size="15"
+                font-weight="700"
+                letter-spacing="0.35"
+            >
+                MICROSERVICES PLATFORM
+            </text>
+
+            <line x1="824" y1="700" x2="1088" y2="700" stroke="#634719" stroke-width="2" />
+
+            <text
+                x="824"
+                y="729"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                Scalable services, authentication,
+            </text>
+
+            <text
+                x="824"
+                y="753"
+                fill="#AEB4C1"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="13"
+                letter-spacing="1"
+            >
+                observability, containers, and CI/CD.
+            </text>
+
+            <text
+                x="956"
+                y="785"
+                text-anchor="middle"
+                fill="#E4B65F"
+                font-family="Arial, Helvetica, sans-serif"
+                font-size="8.5"
+                font-weight="700"
+                letter-spacing="0.55"
+            >
+                REACT • NODE.JS • FASTAPI • DOCKER • KUBERNETES
+            </text>
+        </g>
+    </a>
+</svg>

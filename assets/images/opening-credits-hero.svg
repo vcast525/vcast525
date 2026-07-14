@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="dark-velvet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A020B"/>
+      <stop offset="50%" stop-color="#1A0003"/>
+      <stop offset="100%" stop-color="#310107"/>
+    </linearGradient>
+    <linearGradient id="gold-sunset" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7426"/>
+      <stop offset="50%" stop-color="#F6E27A"/>
+      <stop offset="100%" stop-color="#9A7426"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="500" fill="#0F1015"/>
+
+  <!-- Left Layer Folds -->
+  <path d="M 0 0 C 250 0, 200 500, 0 500 Z" fill="url(#dark-velvet)" opacity="0.7"/>
+  <path d="M 0 0 C 180 0, 120 500, 0 500 Z" fill="url(#dark-velvet)"/>
+
+  <!-- Right Layer Folds -->
+  <path d="M 1200 0 C 950 0, 1000 500, 1200 500 Z" fill="url(#dark-velvet)" opacity="0.7"/>
+  <path d="M 1200 0 C 1020 0, 1080 500, 1200 500 Z" fill="url(#dark-velvet)"/>
+
+  <!-- Premium Typography Array -->
+  <g transform="translate(600, 260)">
+    <text x="0" y="-100" text-anchor="middle" fill="#A0A5B5" font-family="'Montserrat', sans-serif" font-size="13" font-weight="600" letter-spacing="7">A CASTILLO ENGINEERING PRODUCTION</text>
+
+    <!-- Art Deco Flourish Integration directly inside template -->
+    <path d="M -280 15 H -180" stroke="url(#gold-sunset)" stroke-width="2"/>
+    <text x="0" y="25" text-anchor="middle" fill="url(#gold-sunset)" font-family="'Cinzel', serif" font-size="60" font-weight="400" letter-spacing="14">VINCENT CASTILLO</text>
+    <path d="M 180 15 H 280" stroke="url(#gold-sunset)" stroke-width="2"/>
+
+    <rect x="-40" y="55" width="80" height="1.5" fill="#FFFFFF" fill-opacity="0.3"/>
+    <text x="0" y="95" text-anchor="middle" fill="#FFFFFF" font-family="'Montserrat', sans-serif" font-size="18" font-weight="500" letter-spacing="4">ENTERPRISE EXPERIENCE. ENGINEERED FOR WHAT'S NEXT.</text>
+  </g>
+</svg>

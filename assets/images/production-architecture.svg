@@ -1,0 +1,738 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="1200"
+    height="810"
+    viewBox="0 0 1200 810"
+    role="img"
+    aria-labelledby="title description"
+>
+    <title id="title">Production Architecture — Vincent Castillo Engineering Capabilities</title>
+
+    <desc id="description">
+        A cinematic studio control architecture presenting Vincent Castillo's application engineering,
+        software delivery, data engineering, and enterprise technology capabilities.
+    </desc>
+
+    <defs>
+
+        <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#11131A" />
+            <stop offset="55%" stop-color="#0D0F15" />
+            <stop offset="100%" stop-color="#090A0E" />
+        </linearGradient>
+
+        <linearGradient id="cardGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#171B25" />
+            <stop offset="100%" stop-color="#11141C" />
+        </linearGradient>
+
+        <linearGradient id="burgundyGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#4A0A16" />
+            <stop offset="50%" stop-color="#B15164" />
+            <stop offset="100%" stop-color="#4A0A16" />
+        </linearGradient>
+
+        <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#146B82" />
+            <stop offset="50%" stop-color="#4ED8F0" />
+            <stop offset="100%" stop-color="#146B82" />
+        </linearGradient>
+
+        <linearGradient id="violetGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#56457A" />
+            <stop offset="50%" stop-color="#B9A4F5" />
+            <stop offset="100%" stop-color="#56457A" />
+        </linearGradient>
+
+        <linearGradient id="steelBlueGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3F6078" />
+            <stop offset="50%" stop-color="#8FB7D0" />
+            <stop offset="100%" stop-color="#3F6078" />
+        </linearGradient>
+
+        <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#98701E" />
+            <stop offset="30%" stop-color="#D7AE43" />
+            <stop offset="50%" stop-color="#F4DE82" />
+            <stop offset="70%" stop-color="#D7AE43" />
+            <stop offset="100%" stop-color="#98701E" />
+        </linearGradient>
+
+        <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+
+            <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow
+                dx="0"
+                dy="8"
+                stdDeviation="10"
+                flood-color="#000000"
+                flood-opacity="0.58"
+            />
+        </filter>
+
+    </defs>
+
+    <!-- ====================================================== -->
+    <!-- BACKGROUND -->
+    <!-- ====================================================== -->
+
+    <rect
+        width="1200"
+        height="810"
+        fill="url(#backgroundGradient)"
+    />
+
+    <rect
+        x="0"
+        y="0"
+        width="1200"
+        height="12"
+        fill="#430811"
+    />
+
+    <rect
+        x="0"
+        y="798"
+        width="1200"
+        height="12"
+        fill="#430811"
+    />
+
+    <rect
+        x="36"
+        y="34"
+        width="1128"
+        height="742"
+        rx="8"
+        fill="none"
+        stroke="#272C38"
+        stroke-width="3"
+    />
+
+    <rect
+        x="54"
+        y="52"
+        width="1092"
+        height="706"
+        rx="4"
+        fill="none"
+        stroke="#1C202A"
+        stroke-width="2"
+    />
+
+    <!-- ====================================================== -->
+    <!-- SECTION TITLE -->
+    <!-- ====================================================== -->
+
+    <text
+        x="600"
+        y="94"
+        text-anchor="middle"
+        fill="#A7ACBA"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="15"
+        font-weight="600"
+        letter-spacing="8"
+    >
+        ACT II
+    </text>
+
+    <text
+        x="600"
+        y="140"
+        text-anchor="middle"
+        fill="url(#goldGradient)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="34"
+        font-weight="700"
+        letter-spacing="6"
+    >
+        PRODUCTION ARCHITECTURE
+    </text>
+
+    <text
+        x="600"
+        y="176"
+        text-anchor="middle"
+        fill="#D7D9E0"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="500"
+        letter-spacing="4"
+    >
+        CORE COMPETENCIES &amp; STUDIO TOOLSETS
+    </text>
+
+    <g
+        fill="none"
+        stroke="#4B5260"
+        stroke-width="2"
+    >
+        <path d="M425 204 H565" />
+        <path d="M635 204 H775" />
+    </g>
+
+    <polygon
+        points="600,196 608,204 600,212 592,204"
+        fill="#C9A84E"
+        opacity="0.8"
+    />
+
+    <!-- ====================================================== -->
+    <!-- CONNECTING ARCHITECTURE -->
+    <!-- ====================================================== -->
+
+    <g
+        fill="none"
+        stroke="#283746"
+        stroke-width="3"
+        opacity="0.95"
+    >
+        <path d="M600 224 V254" />
+        <path d="M300 254 H900" />
+        <path d="M300 254 V278" />
+        <path d="M900 254 V278" />
+
+        <path d="M600 254 V520" />
+        <path d="M300 520 H900" />
+        <path d="M300 520 V545" />
+        <path d="M900 520 V545" />
+    </g>
+
+    <g filter="url(#softGlow)">
+        <circle cx="600" cy="254" r="7" fill="#4ED8F0" />
+        <circle cx="300" cy="254" r="6" fill="#B15164" />
+        <circle cx="900" cy="254" r="6" fill="#8FB7D0" />
+        <circle cx="600" cy="520" r="7" fill="#C9A84E" />
+        <circle cx="300" cy="520" r="6" fill="#B9A4F5" />
+        <circle cx="900" cy="520" r="6" fill="#8FB7D0" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD ONE — THE ENGINEERING CAST -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="84"
+            y="278"
+            width="500"
+            height="220"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#56313A"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="278"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#burgundyGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(130 328)"
+        stroke="#D07A89"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-22 -10 Q0 -28 22 -10" />
+        <path d="M-22 -10 Q-18 16 0 22 Q18 16 22 -10" />
+        <circle cx="-9" cy="-3" r="3" fill="#D07A89" />
+        <circle cx="9" cy="-3" r="3" fill="#D07A89" />
+        <path d="M-10 10 Q0 17 10 10" />
+    </g>
+
+    <text
+        x="176"
+        y="326"
+        fill="#D07A89"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        THE ENGINEERING CAST
+    </text>
+
+    <text
+        x="176"
+        y="352"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        APPLICATION &amp; API DEVELOPMENT
+    </text>
+
+    <line
+        x1="122"
+        y1="372"
+        x2="546"
+        y2="372"
+        stroke="#4D3038"
+        stroke-width="2"
+    />
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+
+        <rect x="122" y="394" width="188" height="38" rx="5" fill="#211820" />
+
+        <text
+            x="216"
+            y="419"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            PYTHON + SQL
+        </text>
+
+        <rect x="330" y="394" width="216" height="38" rx="5" fill="#211820" />
+
+        <text
+            x="438"
+            y="419"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            JAVASCRIPT
+        </text>
+
+        <rect x="122" y="445" width="188" height="38" rx="5" fill="#211820" />
+
+        <text
+            x="216"
+            y="470"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            REACT
+        </text>
+
+        <rect x="330" y="445" width="216" height="38" rx="5" fill="#211820" />
+
+        <text
+            x="438"
+            y="470"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            FASTAPI + REST
+        </text>
+
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD TWO — BEHIND THE SCENES -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="616"
+            y="278"
+            width="500"
+            height="220"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#2C5360"
+            stroke-width="2"
+        />
+
+        <rect
+            x="616"
+            y="278"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#cyanGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(662 328)"
+        stroke="#4ED8F0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <rect x="-22" y="-4" width="44" height="27" rx="3" />
+        <path d="M-22 -4 L-16 -20 H28 L22 -4 Z" />
+        <path d="M-12 -20 L-2 -4" />
+        <path d="M2 -20 L12 -4" />
+        <path d="M16 -20 L26 -5" />
+    </g>
+
+    <text
+        x="708"
+        y="326"
+        fill="#7CE8F6"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        BEHIND THE SCENES
+    </text>
+
+    <text
+        x="708"
+        y="352"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        DELIVERY, QUALITY &amp; ENGINEERING PROCESS
+    </text>
+
+    <line
+        x1="654"
+        y1="372"
+        x2="1078"
+        y2="372"
+        stroke="#31505A"
+        stroke-width="2"
+    />
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+
+        <rect x="654" y="394" width="188" height="38" rx="5" fill="#14232A" />
+
+        <text
+            x="748"
+            y="419"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            GIT + GITHUB
+        </text>
+
+        <rect x="862" y="394" width="216" height="38" rx="5" fill="#14232A" />
+
+        <text
+            x="970"
+            y="419"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            TESTING
+        </text>
+
+        <rect x="654" y="445" width="188" height="38" rx="5" fill="#14232A" />
+
+        <text
+            x="748"
+            y="470"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            CI / CD
+        </text>
+
+        <rect x="862" y="445" width="216" height="38" rx="5" fill="#14232A" />
+
+        <text
+            x="970"
+            y="470"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            SDLC + DOCS
+        </text>
+
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD THREE — THE DATA STUDIO -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="84"
+            y="520"
+            width="500"
+            height="220"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#594B79"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="520"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#violetGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(130 570)"
+        stroke="#B9A4F5"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <ellipse cx="0" cy="-15" rx="20" ry="8" />
+        <path d="M-20 -15 V14" />
+        <path d="M20 -15 V14" />
+        <ellipse cx="0" cy="14" rx="20" ry="8" />
+        <path d="M-20 0 Q0 12 20 0" />
+    </g>
+
+    <text
+        x="176"
+        y="568"
+        fill="#C7B7FA"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        THE DATA STUDIO
+    </text>
+
+    <text
+        x="176"
+        y="594"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        DATA ENGINEERING &amp; ANALYTICS
+    </text>
+
+    <line
+        x1="122"
+        y1="614"
+        x2="546"
+        y2="614"
+        stroke="#594B79"
+        stroke-width="2"
+    />
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+
+        <rect x="122" y="636" width="188" height="38" rx="5" fill="#201C2D" />
+
+        <text
+            x="216"
+            y="661"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            PANDAS + ETL
+        </text>
+
+        <rect x="330" y="636" width="216" height="38" rx="5" fill="#201C2D" />
+
+        <text
+            x="438"
+            y="661"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            DATABASES
+        </text>
+
+        <rect x="122" y="687" width="188" height="38" rx="5" fill="#201C2D" />
+
+        <text
+            x="216"
+            y="712"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            POWER BI
+        </text>
+
+        <rect x="330" y="687" width="216" height="38" rx="5" fill="#201C2D" />
+
+        <text
+            x="438"
+            y="712"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            TABLEAU
+        </text>
+
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD FOUR — ENTERPRISE PRODUCTION -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="616"
+            y="520"
+            width="500"
+            height="220"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#415C70"
+            stroke-width="2"
+        />
+
+        <rect
+            x="616"
+            y="520"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#steelBlueGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(662 570)"
+        stroke="#8FB7D0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-22 20 H22" />
+        <path d="M-16 20 V-16 H16 V20" />
+        <path d="M-22 -16 H22 L0 -30 Z" />
+        <path d="M-9 -7 V1" />
+        <path d="M0 -7 V1" />
+        <path d="M9 -7 V1" />
+        <path d="M-9 8 V16" />
+        <path d="M0 8 V16" />
+        <path d="M9 8 V16" />
+    </g>
+
+    <text
+        x="708"
+        y="568"
+        fill="#A8C9DD"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        ENTERPRISE PRODUCTION
+    </text>
+
+    <text
+        x="708"
+        y="594"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        ENTERPRISE OPERATIONS &amp; AUTOMATION
+    </text>
+
+    <line
+        x1="654"
+        y1="614"
+        x2="1078"
+        y2="614"
+        stroke="#415C70"
+        stroke-width="2"
+    />
+
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+
+        <rect x="654" y="636" width="188" height="38" rx="5" fill="#16212B" />
+
+        <text
+            x="748"
+            y="661"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            JIRA
+        </text>
+
+        <rect x="862" y="636" width="216" height="38" rx="5" fill="#16212B" />
+
+        <text
+            x="970"
+            y="661"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            CONFLUENCE
+        </text>
+
+        <rect x="654" y="687" width="188" height="38" rx="5" fill="#16212B" />
+
+        <text
+            x="748"
+            y="712"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            SERVICENOW
+        </text>
+
+        <rect x="862" y="687" width="216" height="38" rx="5" fill="#16212B" />
+
+        <text
+            x="970"
+            y="712"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            AUTOMATION
+        </text>
+
+    </g>
+
+</svg>

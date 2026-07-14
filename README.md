@@ -1,148 +1,48 @@
-# 👋 Hi, I'm Vincent Castillo
+<div align="center">
 
-Software Engineer specializing in Python, full-stack development, enterprise automation, data engineering, APIs, and business intelligence solutions.
+<img src="assets/images/opening-credits-hero.svg" alt="Castillo Engineering opening credits featuring Vincent Castillo" width="100%">
 
-I enjoy building enterprise-inspired software that automates workflows, transforms data, and solves real-world business problems through modern software engineering practices.
-
----
-
-# 🚀 Featured Technologies
-
-## 🐍 Languages
-
-- Python
-- SQL
-- JavaScript
+</div>
 
 ---
 
-## 🖥️ Application Development
+<div align="center">
 
-- Streamlit
-- React
-- Angular
+<img src="assets/images/feature-presentation.svg" alt="The Feature Presentation showing Vincent Castillo's progression from enterprise technology to software engineering" width="100%">
 
----
-
-## 🔌 API Development
-
-- FastAPI
-- REST APIs
-- Swagger UI
+</div>
 
 ---
 
-## 🔒 Authentication & Security
+<div align="center">
 
-- JWT Authentication
-- Role-Based Access Control (RBAC)
-- Password Hashing (bcrypt)
-- OAuth Concepts
+<img src="assets/images/production-architecture.svg" alt="Production Architecture showing Vincent Castillo's core engineering, delivery, data, and enterprise technology capabilities" width="100%">
 
----
-
-## ☁️ Cloud & DevOps
-
-- Azure
-- Azure DevOps
-- Git
-- GitHub
+</div>
 
 ---
 
-## 🏢 Enterprise Platforms
+<div align="center">
 
-- Jira
-- Confluence
-- ServiceNow
+<img src="assets/images/technical-repertoire.svg" alt="The Technical Repertoire showing Vincent Castillo's languages, frameworks, data tools, delivery platforms, and enterprise systems" width="100%">
 
----
-
-## 🗄️ Databases & Data Tools
-
-- SQLite
-- DBeaver
-- Pandas
+</div>
 
 ---
 
-## 🔄 Data Engineering & Automation
+<div align="center">
 
-- ETL Pipelines
-- Data Validation
-- Data Transformation
-- Reporting Automation
-- Alteryx
-- KNIME
+<img src="assets/images/selected-productions.svg" alt="Selected Productions featuring six software engineering portfolio projects by Vincent Castillo" width="100%">
+
+</div>
 
 ---
 
-## 📊 Business Intelligence & Analytics
+<div align="center">
 
-- Power BI
-- Tableau
-- MicroStrategy
-- Cognos Analytics
-- Qlik
+<img src="assets/images/box-office.svg" alt="The Box Office showing GitHub repository metrics, language distribution, contribution activity, and portfolio performance" width="100%">
+
+</div>
 
 ---
 
-## 📈 Enterprise Reporting
-
-- Executive Reporting
-- KPI Dashboards
-- Operational Reporting
-- Exception Reporting
-- Data Visualization
-
----
-
-## ⚙️ Software Engineering
-
-- CRUD Operations
-- Modular Architecture
-- Software Development Lifecycle (SDLC)
-- Version Control
-- Unit Testing
-- Technical Documentation
-
----
-
-## 🖼️ Image Processing
-
-- Pillow
-
----
-
-# 🏆 Featured Portfolio Projects
-
-- 🏆 Academy Awards Poster Automation Engine
-- 📊 Enterprise Reporting Automation Engine
-- 📋 Project Management Portal
-- 🚀 Enterprise Deployment & CI/CD Dashboard
-- 🔐 Enterprise Access Management Portal
-- 🤖 AI Knowledge Assistant
-
----
-
-# 🎯 Currently Building
-
-I'm currently building an enterprise software engineering portfolio consisting of automation, analytics, AI, data engineering, and full-stack application projects.
-
----
-
-# 🌱 Currently Learning
-
-- React
-- Angular
-- JavaScript
-- CSS
-- Cloud Development
-- AI-Assisted Software Engineering
-
----
-
-# 📫 Connect With Me
-
-- LinkedIn
-- GitHub
