@@ -74,7 +74,7 @@ def smooth_vertical_interpolation(image_path, output_path):
 
 # --- RUN THE SCRIPT ---
 # Ensure this continues to pull your ORIGINAL text image so it repairs cleanly!
-input_file = '/Users/vincent/Documents/PyCharmProjects/vcast525/assets/trailer/closing-theater-curtain.png'
-output_file = '/Users/vincent/Documents/PyCharmProjects/vcast525/assets/trailer/clean-theater-curtain.png'
+input_file = '/phase-1-github-profile-trailer/assets/trailer/closing-theater-curtain.png'
+output_file = '/phase-1-github-profile-trailer/assets/trailer/clean-theater-curtain.png'
 
 smooth_vertical_interpolation(input_file, output_file)

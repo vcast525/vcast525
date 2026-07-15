@@ -127,8 +127,8 @@ def absolute_perfection_gradient_text(input_image_path, output_image_path):
 
 
 # --- RUN THE SCRIPT ---
-input_file = '/Users/vincent/Documents/PyCharmProjects/vcast525/assets/trailer/closing-theater-curtain.png'
-output_file = '/Users/vincent/Documents/PyCharmProjects/vcast525/assets/trailer/closing-curtain-perfect-text.png'
+input_file = '/phase-1-github-profile-trailer/assets/trailer/closing-theater-curtain.png'
+output_file = '/phase-1-github-profile-trailer/assets/trailer/closing-curtain-perfect-text.png'
 
 absolute_perfection_gradient_text(input_file, output_file)
 

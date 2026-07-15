@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/trailer/github-profile-trailer.gif" alt="Animated cinematic preview of Vincent Castillo's engineering portfolio" width="100%">
+<img src="phase-1-github-profile-trailer/assets/trailer/github-profile-trailer.gif" alt="Animated cinematic preview of Vincent Castillo's engineering portfolio" width="100%">
 
 </div>
 

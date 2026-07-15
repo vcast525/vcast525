@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 # PROJECT PATHS
 # ============================================================
 
-PROJECT_ROOT: Final[Path] = Path(__file__).resolve().parent.parent
+PROJECT_ROOT: Final[Path] = Path(__file__).resolve().parents[2]
 IMAGES_DIRECTORY: Final[Path] = PROJECT_ROOT / "assets" / "images"
 TRAILER_DIRECTORY: Final[Path] = PROJECT_ROOT / "assets" / "trailer"
 FRAMES_DIRECTORY: Final[Path] = TRAILER_DIRECTORY / "frames"
@@ -21,15 +21,9 @@ OUTPUT_GIF: Final[Path] = (
     TRAILER_DIRECTORY / "github-profile-trailer.gif"
 )
 
-MASTER_CURTAIN_IMAGE: Final[Path] = (
-    TRAILER_DIRECTORY / "master-curtain.png"
-)
 
-CURTAIN_FINALE_IMAGE: Final[Path] = (
-    TRAILER_DIRECTORY / "closing-curtain-perfect-text.png"
-)
 # ============================================================
-# MASTER TRAILER FORMAT — STANDARDIZED CINEMA FRAME
+# MASTER TRAILER FORMAT — MATCHES ACT III
 # ============================================================
 
 FRAME_WIDTH: Final[int] = 1200
@@ -266,39 +260,6 @@ def draw_centered_text(
 
         x_position += character_width + spacing
 
-# ============================================================
-# CURTAIN IMAGE LOADER
-# ============================================================
-
-def load_curtain_image(
-    curtain_path: Path,
-) -> Image.Image:
-    """
-    Load a photographic curtain image and resize it to the
-    trailer resolution.
-
-    The artwork becomes the master curtain used throughout
-    the animation.
-    """
-
-    if not curtain_path.exists():
-        raise FileNotFoundError(
-            f"Missing curtain image: {curtain_path}"
-        )
-
-    with Image.open(curtain_path) as image:
-
-        curtain = image.convert("RGB")
-
-    curtain = curtain.resize(
-        (
-            FRAME_WIDTH,
-            FRAME_HEIGHT,
-        ),
-        Image.Resampling.LANCZOS,
-    )
-
-    return curtain
 
 # ============================================================
 # SVG CONVERSION AND STANDARDIZATION
@@ -309,8 +270,10 @@ def convert_svg_to_png(
     png_path: Path,
 ) -> None:
     """
-    Render every SVG directly into the standardized
-    1200 × 800 trailer viewport.
+    Render every SVG directly into the same 1200 × 860 viewport.
+
+    CairoSVG scales each source SVG to the same outside dimensions,
+    matching the dimensions of Act III.
     """
 
     cairosvg.svg2png(
@@ -355,6 +318,152 @@ def normalize_scene(
 # ============================================================
 # CLOSED BURGUNDY CURTAIN
 # ============================================================
+
+def draw_curtain_folds(
+    overlay: Image.Image,
+) -> None:
+    """Draw deep burgundy velvet folds."""
+
+    draw = ImageDraw.Draw(overlay)
+
+    draw.rectangle(
+        (0, 0, FRAME_WIDTH, FRAME_HEIGHT),
+        fill=(*CURTAIN_BASE, 255),
+    )
+
+    fold_spacing = 58
+
+    for x_position in range(
+        -50,
+        FRAME_WIDTH + fold_spacing,
+        fold_spacing,
+    ):
+        draw.polygon(
+            [
+                (x_position, 0),
+                (x_position + 27, 0),
+                (x_position - 10, FRAME_HEIGHT),
+                (x_position - 45, FRAME_HEIGHT),
+            ],
+            fill=(*CURTAIN_NEAR_BLACK, 225),
+        )
+
+        draw.polygon(
+            [
+                (x_position + 10, 0),
+                (x_position + 28, 0),
+                (x_position - 8, FRAME_HEIGHT),
+                (x_position - 23, FRAME_HEIGHT),
+            ],
+            fill=(*CURTAIN_DEEP, 225),
+        )
+
+        draw.polygon(
+            [
+                (x_position + 25, 0),
+                (x_position + 39, 0),
+                (x_position + 8, FRAME_HEIGHT),
+                (x_position - 5, FRAME_HEIGHT),
+            ],
+            fill=(*CURTAIN_HIGHLIGHT, 86),
+        )
+
+        draw.line(
+            (
+                x_position + 14,
+                0,
+                x_position - 18,
+                FRAME_HEIGHT,
+            ),
+            fill=(*CURTAIN_MID, 125),
+            width=7,
+        )
+
+    center_x = FRAME_WIDTH // 2
+
+    draw.rectangle(
+        (
+            center_x - 6,
+            0,
+            center_x + 6,
+            FRAME_HEIGHT,
+        ),
+        fill=(*CURTAIN_NEAR_BLACK, 255),
+    )
+
+def draw_curtain_valance(
+    overlay: Image.Image,
+) -> None:
+    """Draw the scalloped upper theater valance."""
+
+    draw = ImageDraw.Draw(overlay)
+
+    draw.rectangle(
+        (0, 0, FRAME_WIDTH, 75),
+        fill=(*CURTAIN_NEAR_BLACK, 255),
+    )
+
+    scallop_width = 155
+    valance_height = 150
+
+    for x_position in range(
+        -30,
+        FRAME_WIDTH + scallop_width,
+        scallop_width,
+    ):
+        draw.ellipse(
+            (
+                x_position,
+                12,
+                x_position + scallop_width,
+                valance_height,
+            ),
+            fill=(*CURTAIN_DEEP, 255),
+        )
+
+        draw.ellipse(
+            (
+                x_position + 18,
+                20,
+                x_position + scallop_width - 18,
+                valance_height - 8,
+            ),
+            fill=(*CURTAIN_BASE, 175),
+        )
+
+        draw.arc(
+            (
+                x_position,
+                18,
+                x_position + scallop_width,
+                valance_height + 8,
+            ),
+            start=5,
+            end=175,
+            fill=(*GOLD_DARK, 220),
+            width=4,
+        )
+
+    draw.line(
+        (0, 126, FRAME_WIDTH, 126),
+        fill=(*GOLD, 220),
+        width=4,
+    )
+
+
+def create_closed_curtain_base() -> Image.Image:
+    """Create the full closed-curtain image."""
+
+    overlay = Image.new(
+        "RGBA",
+        (FRAME_WIDTH, FRAME_HEIGHT),
+        (0, 0, 0, 255),
+    )
+
+    draw_curtain_folds(overlay)
+    draw_curtain_valance(overlay)
+
+    return overlay.convert("RGB")
 
 
 # ============================================================
@@ -407,12 +516,7 @@ def draw_searchlights(
     progress: float,
     intensity: float = 1.0,
 ) -> None:
-    """
-    Draw warm theatrical spotlights mounted above the curtain.
-
-    The beams sweep slowly downward across the velvet instead
-    of rising upward from floor-mounted premiere lights.
-    """
+    """Draw four continuously moving premiere lights."""
 
     overlay = Image.new(
         "RGBA",
@@ -422,126 +526,106 @@ def draw_searchlights(
 
     draw = ImageDraw.Draw(overlay)
 
-    movement_one = math.sin(
-        progress * math.tau
-    )
+    center_x = FRAME_WIDTH // 2
 
-    movement_two = math.sin(
-        progress * math.tau + math.pi
-    )
+    sweeps = [
+        math.sin(progress * math.tau),
+        math.sin(progress * math.tau + 1.6),
+        math.sin(progress * math.tau + 3.1),
+        math.sin(progress * math.tau + 4.7),
+    ]
 
-    lights = [
-        {
-            "origin": (105, 115),
-            "target": (
-                int(235 + movement_one * 85),
-                555,
-            ),
-            "base_width": 10,
-            "target_width": 92,
-        },
-        {
-            "origin": (355, 118),
-            "target": (
-                int(430 + movement_two * 70),
-                510,
-            ),
-            "base_width": 9,
-            "target_width": 78,
-        },
-        {
-            "origin": (845, 118),
-            "target": (
-                int(770 + movement_one * 70),
-                510,
-            ),
-            "base_width": 9,
-            "target_width": 78,
-        },
-        {
-            "origin": (1095, 115),
-            "target": (
-                int(965 + movement_two * 85),
-                555,
-            ),
-            "base_width": 10,
-            "target_width": 92,
-        },
+    beams = [
+        (
+            72,
+            FRAME_HEIGHT - 24,
+            int(center_x - 290 + sweeps[0] * 165),
+            180,
+            18,
+            95,
+        ),
+        (
+            260,
+            FRAME_HEIGHT - 20,
+            int(center_x - 70 + sweeps[1] * 190),
+            120,
+            17,
+            90,
+        ),
+        (
+            FRAME_WIDTH - 260,
+            FRAME_HEIGHT - 20,
+            int(center_x + 70 + sweeps[2] * 190),
+            120,
+            17,
+            90,
+        ),
+        (
+            FRAME_WIDTH - 72,
+            FRAME_HEIGHT - 24,
+            int(center_x + 290 + sweeps[3] * 165),
+            180,
+            18,
+            95,
+        ),
     ]
 
     beam_alpha = clamp(
-        int(72 * intensity),
+        int(46 * intensity),
         0,
         255,
     )
 
-    core_alpha = clamp(
-        int(110 * intensity),
+    line_alpha = clamp(
+        int(58 * intensity),
         0,
         255,
     )
 
-    fixture_alpha = clamp(
-        int(225 * intensity),
+    source_alpha = clamp(
+        int(190 * intensity),
         0,
         255,
     )
 
-    for light in lights:
-        origin_x, origin_y = light["origin"]
-        target_x, target_y = light["target"]
-
+    for beam in beams:
         polygon = create_light_beam_polygon(
-            origin_x=origin_x,
-            origin_y=origin_y,
-            target_x=target_x,
-            target_y=target_y,
-            base_width=light["base_width"],
-            target_width=light["target_width"],
+            origin_x=beam[0],
+            origin_y=beam[1],
+            target_x=beam[2],
+            target_y=beam[3],
+            base_width=beam[4],
+            target_width=beam[5],
         )
 
-        # Wide amber beam.
         draw.polygon(
             polygon,
-            fill=(255, 177, 52, beam_alpha),
-        )
-
-        # Bright central beam core.
-        draw.line(
-            (
-                origin_x,
-                origin_y,
-                target_x,
-                target_y,
-            ),
-            fill=(255, 216, 126, core_alpha),
-            width=10,
-        )
-
-        # Black-gold overhead spotlight fixture.
-        draw.polygon(
-            [
-                (origin_x - 15, origin_y - 16),
-                (origin_x + 15, origin_y - 16),
-                (origin_x + 21, origin_y + 7),
-                (origin_x - 21, origin_y + 7),
-            ],
-            fill=(15, 12, 8, fixture_alpha),
+            fill=(*SEARCHLIGHT_COLOR, beam_alpha),
         )
 
         draw.line(
             (
-                origin_x - 16,
-                origin_y + 4,
-                origin_x + 16,
-                origin_y + 4,
+                beam[0],
+                beam[1],
+                beam[2],
+                beam[3],
             ),
-            fill=(184, 124, 28, fixture_alpha),
-            width=4,
+            fill=(*SEARCHLIGHT_COLOR, line_alpha),
+            width=8,
+        )
+
+        draw.ellipse(
+            (
+                beam[0] - 18,
+                beam[1] - 14,
+                beam[0] + 18,
+                beam[1] + 14,
+            ),
+            fill=(*GOLD_LIGHT, source_alpha),
         )
 
     overlay = overlay.filter(
-        ImageFilter.GaussianBlur(radius=18)
+        ImageFilter.GaussianBlur(radius=15)
     )
 
     frame.paste(
@@ -671,9 +755,7 @@ def create_curtain_prologue(
     frames: list[Image.Image] = []
     durations: list[int] = []
 
-    base_curtain = load_curtain_image(
-        MASTER_CURTAIN_IMAGE
-    )
+    base_curtain = create_closed_curtain_base()
 
     for step in range(steps):
         progress = step / max(
@@ -804,9 +886,7 @@ def create_opening_curtain_frame(
         0.62 + 0.38 * opening_progress,
     )
 
-    closed_curtain = load_curtain_image(
-        MASTER_CURTAIN_IMAGE
-    )
+    closed_curtain = create_closed_curtain_base()
 
     for side in ("left", "right"):
         panel_mask = create_curtain_panel_mask(
@@ -1577,9 +1657,7 @@ def create_curtain_close(
 
     frames: list[Image.Image] = []
 
-    closed_curtain = load_curtain_image(
-        MASTER_CURTAIN_IMAGE
-    )
+    closed_curtain = create_closed_curtain_base()
 
     for step in range(steps + 1):
         progress = step / steps
@@ -1615,37 +1693,133 @@ def create_curtain_close(
 
     return frames
 
-def load_curtain_finale_background() -> Image.Image:
-    """Load the completed photorealistic closing-curtain card."""
-
-    return load_curtain_image(
-        CURTAIN_FINALE_IMAGE
-    )
 
 # ============================================================
 # CLOSING CURTAIN FINALE
 # ============================================================
 
+def draw_closing_message(
+    frame: Image.Image,
+    opacity: int,
+) -> None:
+    """Draw the final theatrical thank-you message."""
+
+    overlay = Image.new(
+        "RGBA",
+        (FRAME_WIDTH, FRAME_HEIGHT),
+        (0, 0, 0, 0),
+    )
+
+    draw = ImageDraw.Draw(overlay)
+
+    production_font = get_font(
+        18,
+        bold=True,
+    )
+
+    title_font = get_font(
+        42,
+        bold=True,
+        serif=True,
+    )
+
+    subtitle_font = get_font(
+        20,
+    )
+
+    draw_centered_text(
+        draw=draw,
+        text="A CASTILLO ENGINEERING PRODUCTION",
+        y_position=305,
+        font=production_font,
+        fill=(*GOLD_LIGHT, opacity),
+        spacing=4,
+    )
+
+    draw.line(
+        (345, 356, 515, 356),
+        fill=(*GOLD, opacity),
+        width=2,
+    )
+
+    draw.line(
+        (685, 356, 855, 356),
+        fill=(*GOLD, opacity),
+        width=2,
+    )
+
+    draw.polygon(
+        [
+            (600, 347),
+            (609, 356),
+            (600, 365),
+            (591, 356),
+        ],
+        fill=(*GOLD_LIGHT, opacity),
+    )
+
+    draw_centered_text(
+        draw=draw,
+        text="THANK YOU FOR ATTENDING",
+        y_position=390,
+        font=title_font,
+        fill=(255, 248, 223, opacity),
+        spacing=2,
+    )
+
+    draw_centered_text(
+        draw=draw,
+        text="THE FULL INTERACTIVE PRODUCTION IS COMING NEXT",
+        y_position=458,
+        font=subtitle_font,
+        fill=(224, 225, 231, opacity),
+        spacing=2,
+    )
+
+    frame.paste(
+        overlay,
+        (0, 0),
+        overlay,
+    )
+
+
+def calculate_closing_message_opacity(
+    progress: float,
+) -> int:
+    """Fade the closing message in, hold it, and fade it out."""
+
+    if progress < 0.22:
+        opacity = int(
+            255 * (progress / 0.22)
+        )
+    elif progress < 0.72:
+        opacity = 255
+    else:
+        opacity = int(
+            255 * ((1.0 - progress) / 0.28)
+        )
+
+    return clamp(
+        opacity,
+        0,
+        255,
+    )
+
+
 def create_closing_curtain_finale(
     current_scene: Image.Image,
     closing_steps: int = 24,
-    reveal_steps: int = 18,
-    hold_steps: int = 18,
-    fade_steps: int = 8,
+    message_steps: int = 32,
 ) -> tuple[list[Image.Image], list[int]]:
     """
-    Close the animated curtains over the Box Office scene, then
-    dissolve into the photorealistic theatrical closing card.
-
-    The final image is used exactly as designed, including its
-    curtain texture, lighting, typography, decorative lines,
-    and stars.
+    Close the curtains, restore the premiere searchlights,
+    display the closing message, and prepare a smooth loop.
     """
 
     frames: list[Image.Image] = []
     durations: list[int] = []
 
-    # First preserve the existing animated curtain-closing motion.
+    # First close the curtains over the Box Office scene.
     curtain_frames = create_curtain_close(
         current_scene=current_scene,
         steps=closing_steps,
@@ -1657,54 +1831,52 @@ def create_closing_curtain_finale(
             TRANSITION_DURATION_MS
         )
 
-    blank_closed_curtain = load_curtain_image(
-        MASTER_CURTAIN_IMAGE
-    )
+    closed_curtain = create_closed_curtain_base()
 
-    finale_background = load_curtain_finale_background()
+    # Then show moving lights and the closing message.
+    for step in range(message_steps):
+        progress = step / max(
+            message_steps - 1,
+            1,
+        )
 
-    # Smoothly dissolve from the coded curtain into the exact
-    # photorealistic finale image.
-    for step in range(1, reveal_steps + 1):
-        progress = step / reveal_steps
+        frame = closed_curtain.copy()
 
-        eased_progress = (
-            1 - math.cos(progress * math.pi)
-        ) / 2
+        # End near the same searchlight position used by
+        # the beginning of the prologue for a smoother loop.
+        light_progress = (
+            0.70 + progress * 0.30
+        ) % 1.0
 
-        frame = Image.blend(
-            blank_closed_curtain,
-            finale_background,
-            eased_progress,
+        draw_searchlights(
+            frame=frame,
+            progress=light_progress,
+            intensity=1.0,
+        )
+
+        draw_closing_message(
+            frame=frame,
+            opacity=calculate_closing_message_opacity(
+                progress
+            ),
         )
 
         frames.append(frame)
         durations.append(
-            TRANSITION_DURATION_MS
-        )
-
-    # Hold the completed closing card long enough to read.
-    for _ in range(hold_steps):
-        frames.append(
-            finale_background.copy()
-        )
-
-        durations.append(
             PROLOGUE_FRAME_DURATION_MS
         )
 
-    # Gently darken the ending before the GIF returns
-    # to the opening prologue.
-    for step in range(1, fade_steps + 1):
-        progress = step / fade_steps
+    # Final curtain frames contain lights but no text,
+    # allowing the GIF to loop naturally into its prologue.
+    for step in range(5):
+        progress = step / 4
 
-        brightness = (
-            1.0 - 0.18 * progress
-        )
+        frame = closed_curtain.copy()
 
-        frame = adjust_brightness(
-            finale_background,
-            brightness,
+        draw_searchlights(
+            frame=frame,
+            progress=progress * 0.04,
+            intensity=1.0,
         )
 
         frames.append(frame)
@@ -1724,7 +1896,7 @@ def load_scenes() -> list[Image.Image]:
     normalized_scenes: list[Image.Image] = []
 
     print(
-        "🎬 Preparing standardized 1200 × 800 scenes..."
+        "🎬 Preparing standardized 1200 × 860 scenes..."
     )
 
     for index, scene_filename in enumerate(
@@ -1784,12 +1956,7 @@ def save_trailer_gif(
     frames: list[Image.Image],
     durations: list[int],
 ) -> None:
-    """
-    Export the trailer using one shared adaptive color palette.
-
-    A global palette prevents metallic gradients and card accents
-    from shifting colors between frames during GIF compression.
-    """
+    """Export all frames as an optimized looping GIF."""
 
     if not frames:
         raise ValueError(
@@ -1801,85 +1968,8 @@ def save_trailer_gif(
             "Frame and duration counts do not match."
         )
 
-    # --------------------------------------------------------
-    # BUILD ONE GLOBAL PALETTE FROM REPRESENTATIVE FRAMES
-    # --------------------------------------------------------
-
-    sample_count = min(
-        24,
-        len(frames),
-    )
-
-    sample_indices = [
-        int(
-            index
-            * (len(frames) - 1)
-            / max(sample_count - 1, 1)
-        )
-        for index in range(sample_count)
-    ]
-
-    thumbnail_width = 300
-    thumbnail_height = 200
-
-    palette_reference = Image.new(
-        "RGB",
-        (
-            thumbnail_width * 4,
-            thumbnail_height * 6,
-        ),
-        BLACK,
-    )
-
-    for sample_position, frame_index in enumerate(
-        sample_indices
-    ):
-        thumbnail = frames[frame_index].convert(
-            "RGB"
-        ).resize(
-            (
-                thumbnail_width,
-                thumbnail_height,
-            ),
-            Image.Resampling.LANCZOS,
-        )
-
-        column = sample_position % 4
-        row = sample_position // 4
-
-        palette_reference.paste(
-            thumbnail,
-            (
-                column * thumbnail_width,
-                row * thumbnail_height,
-            ),
-        )
-
-    global_palette = palette_reference.quantize(
-        colors=256,
-        method=Image.Quantize.MEDIANCUT,
-    )
-
-    # --------------------------------------------------------
-    # APPLY THE SAME PALETTE TO EVERY FRAME
-    # --------------------------------------------------------
-
-    palette_frames: list[Image.Image] = []
-
-    for frame in frames:
-        palette_frame = frame.convert(
-            "RGB"
-        ).quantize(
-            palette=global_palette,
-            dither=Image.Dither.FLOYDSTEINBERG,
-        )
-
-        palette_frames.append(
-            palette_frame
-        )
-
-    first_frame = palette_frames[0]
-    remaining_frames = palette_frames[1:]
+    first_frame = frames[0]
+    remaining_frames = frames[1:]
 
     first_frame.save(
         OUTPUT_GIF,
@@ -1887,9 +1977,10 @@ def save_trailer_gif(
         append_images=remaining_frames,
         duration=durations,
         loop=0,
-        optimize=False,
+        optimize=True,
         disposal=2,
     )
+
 
 # ============================================================
 # TRAILER ASSEMBLY HELPERS
