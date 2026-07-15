@@ -1,6 +1,9 @@
+
+---
+
 <div align="center">
 
-<img src="assets/images/opening-credits-hero.svg" alt="Castillo Engineering opening credits featuring Vincent Castillo" width="100%">
+<img src="assets/trailer/github-profile-trailer.gif" alt="Animated cinematic preview of Vincent Castillo's engineering portfolio" width="100%">
 
 </div>
 
@@ -8,41 +11,23 @@
 
 <div align="center">
 
-<img src="assets/images/feature-presentation.svg" alt="The Feature Presentation showing Vincent Castillo's progression from enterprise technology to software engineering" width="100%">
+## 🎟️ Enter the Full Production
+
+The complete interactive Castillo Engineering experience is currently in production.
+
+Explore the full portfolio experience soon through GitHub Pages.
 
 </div>
 
 ---
 
-<div align="center">
+## 🎬 Selected Repositories
 
-<img src="assets/images/production-architecture.svg" alt="Production Architecture showing Vincent Castillo's core engineering, delivery, data, and enterprise technology capabilities" width="100%">
-
-</div>
-
----
-
-<div align="center">
-
-<img src="assets/images/technical-repertoire.svg" alt="The Technical Repertoire showing Vincent Castillo's languages, frameworks, data tools, delivery platforms, and enterprise systems" width="100%">
-
-</div>
+- [Enterprise Deployment CI/CD Dashboard](https://github.com/vcast525/enterprise-deployment-cicd-dashboard)
+- [Academy Awards Poster Automation Engine](https://github.com/vcast525/academy-awards-poster-automation-engine)
+- [Enterprise Reporting Automation Engine](https://github.com/vcast525/enterprise-reporting-automation-engine)
+- [Risk Control API Platform](https://github.com/vcast525/risk-control-api-platform)
+- [Distributed Web Intelligence Search](https://github.com/vcast525/distributed-web-intelligence-search)
+- [Nexus Cloud-Native Microservices Platform](https://github.com/vcast525/nexus-cloud-native-microservices-platform)
 
 ---
-
-<div align="center">
-
-<img src="assets/images/selected-productions.svg" alt="Selected Productions featuring six software engineering portfolio projects by Vincent Castillo" width="100%">
-
-</div>
-
----
-
-<div align="center">
-
-<img src="assets/images/box-office.svg" alt="The Box Office showing GitHub repository metrics, language distribution, contribution activity, and portfolio performance" width="100%">
-
-</div>
-
----
-

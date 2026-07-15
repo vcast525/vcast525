@@ -1,0 +1,369 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="1200"
+    height="800"
+    viewBox="0 0 1200 800"
+    role="img"
+    aria-labelledby="title description"
+>
+    <title id="title">
+        Castillo Engineering Master Film Frame
+    </title>
+
+    <desc id="description">
+        A reusable cinematic film-frame template with matching top and bottom
+        sprocket strips, shared borders, and a standardized content-safe area.
+    </desc>
+
+    <defs>
+
+        <!-- ================================================== -->
+        <!-- BACKGROUND -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="backgroundGradient"
+            x1="0%"
+            y1="0%"
+            x2="0%"
+            y2="100%"
+        >
+            <stop offset="0%" stop-color="#11131A" />
+            <stop offset="52%" stop-color="#0D0F15" />
+            <stop offset="100%" stop-color="#090A0E" />
+        </linearGradient>
+
+        <radialGradient
+            id="centerGlow"
+            cx="50%"
+            cy="44%"
+            r="70%"
+        >
+            <stop
+                offset="0%"
+                stop-color="#1C2330"
+                stop-opacity="0.72"
+            />
+
+            <stop
+                offset="58%"
+                stop-color="#111722"
+                stop-opacity="0.22"
+            />
+
+            <stop
+                offset="100%"
+                stop-color="#090A0E"
+                stop-opacity="0"
+            />
+        </radialGradient>
+
+        <!-- ================================================== -->
+        <!-- FILM STRIP SURFACES -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="filmStripGradient"
+            x1="0%"
+            y1="0%"
+            x2="0%"
+            y2="100%"
+        >
+            <stop offset="0%" stop-color="#08090D" />
+            <stop offset="50%" stop-color="#161922" />
+            <stop offset="100%" stop-color="#07080B" />
+        </linearGradient>
+
+        <linearGradient
+            id="filmEdgeGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#6E4C19" />
+            <stop offset="30%" stop-color="#BE9238" />
+            <stop offset="50%" stop-color="#E0C46B" />
+            <stop offset="70%" stop-color="#BE9238" />
+            <stop offset="100%" stop-color="#6E4C19" />
+        </linearGradient>
+
+        <!-- ================================================== -->
+        <!-- SHADOWS -->
+        <!-- ================================================== -->
+
+        <filter
+            id="frameShadow"
+            x="-20%"
+            y="-20%"
+            width="140%"
+            height="150%"
+        >
+            <feDropShadow
+                dx="0"
+                dy="9"
+                stdDeviation="12"
+                flood-color="#000000"
+                flood-opacity="0.62"
+            />
+        </filter>
+
+        <filter
+            id="softGlow"
+            x="-40%"
+            y="-40%"
+            width="180%"
+            height="180%"
+        >
+            <feGaussianBlur
+                stdDeviation="3"
+                result="blur"
+            />
+
+            <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <!-- ================================================== -->
+        <!-- REUSABLE SPROCKET HOLE -->
+        <!-- ================================================== -->
+
+        <rect
+            id="sprocketHole"
+            x="0"
+            y="0"
+            width="28"
+            height="16"
+            rx="4"
+        />
+
+    </defs>
+
+    <!-- ====================================================== -->
+    <!-- FULL BACKGROUND -->
+    <!-- ====================================================== -->
+
+    <rect
+        width="1200"
+        height="800"
+        fill="url(#backgroundGradient)"
+    />
+
+    <rect
+        width="1200"
+        height="800"
+        fill="url(#centerGlow)"
+    />
+
+    <!-- ====================================================== -->
+    <!-- TOP FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+
+        <rect
+            x="0"
+            y="0"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="46"
+            width="1200"
+            height="4"
+            fill="url(#filmEdgeGradient)"
+        />
+
+    </g>
+
+    <!-- Top sprocket holes -->
+
+    <g
+        fill="#343946"
+        stroke="#636A79"
+        stroke-width="1.5"
+    >
+        <use href="#sprocketHole" x="18" y="20" />
+        <use href="#sprocketHole" x="76" y="20" />
+        <use href="#sprocketHole" x="134" y="20" />
+        <use href="#sprocketHole" x="192" y="20" />
+        <use href="#sprocketHole" x="250" y="20" />
+        <use href="#sprocketHole" x="308" y="20" />
+        <use href="#sprocketHole" x="366" y="20" />
+        <use href="#sprocketHole" x="424" y="20" />
+        <use href="#sprocketHole" x="482" y="20" />
+        <use href="#sprocketHole" x="540" y="20" />
+        <use href="#sprocketHole" x="598" y="20" />
+        <use href="#sprocketHole" x="656" y="20" />
+        <use href="#sprocketHole" x="714" y="20" />
+        <use href="#sprocketHole" x="772" y="20" />
+        <use href="#sprocketHole" x="830" y="20" />
+        <use href="#sprocketHole" x="888" y="20" />
+        <use href="#sprocketHole" x="946" y="20" />
+        <use href="#sprocketHole" x="1004" y="20" />
+        <use href="#sprocketHole" x="1062" y="20" />
+        <use href="#sprocketHole" x="1120" y="20" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- BOTTOM FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="4"
+            fill="url(#filmEdgeGradient)"
+        />
+
+    </g>
+
+    <!-- Bottom sprocket holes -->
+
+    <g
+        fill="#343946"
+        stroke="#636A79"
+        stroke-width="1.5"
+    >
+        <use href="#sprocketHole" x="18" y="767" />
+        <use href="#sprocketHole" x="76" y="767" />
+        <use href="#sprocketHole" x="134" y="767" />
+        <use href="#sprocketHole" x="192" y="767" />
+        <use href="#sprocketHole" x="250" y="767" />
+        <use href="#sprocketHole" x="308" y="767" />
+        <use href="#sprocketHole" x="366" y="767" />
+        <use href="#sprocketHole" x="424" y="767" />
+        <use href="#sprocketHole" x="482" y="767" />
+        <use href="#sprocketHole" x="540" y="767" />
+        <use href="#sprocketHole" x="598" y="767" />
+        <use href="#sprocketHole" x="656" y="767" />
+        <use href="#sprocketHole" x="714" y="767" />
+        <use href="#sprocketHole" x="772" y="767" />
+        <use href="#sprocketHole" x="830" y="767" />
+        <use href="#sprocketHole" x="888" y="767" />
+        <use href="#sprocketHole" x="946" y="767" />
+        <use href="#sprocketHole" x="1004" y="767" />
+        <use href="#sprocketHole" x="1062" y="767" />
+        <use href="#sprocketHole" x="1120" y="767" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- STANDARDIZED MAIN STAGE -->
+    <!-- ====================================================== -->
+
+    <rect
+        x="34"
+        y="70"
+        width="1132"
+        height="680"
+        rx="10"
+        fill="none"
+        stroke="#292E3A"
+        stroke-width="3"
+    />
+
+    <rect
+        x="52"
+        y="88"
+        width="1096"
+        height="644"
+        rx="6"
+        fill="none"
+        stroke="#1C202A"
+        stroke-width="2"
+    />
+
+    <!-- Inner gold projection line -->
+
+    <rect
+        x="64"
+        y="100"
+        width="1072"
+        height="620"
+        rx="4"
+        fill="none"
+        stroke="url(#filmEdgeGradient)"
+        stroke-width="1.5"
+        opacity="0.48"
+    />
+
+    <!-- ====================================================== -->
+    <!-- CONTENT-SAFE AREA GUIDE -->
+    <!-- Delete this group when applying the frame to real slides -->
+    <!-- ====================================================== -->
+
+    <g
+        id="safeAreaGuide"
+        opacity="0.72"
+    >
+
+        <rect
+            x="84"
+            y="120"
+            width="1032"
+            height="580"
+            rx="6"
+            fill="#10131B"
+            fill-opacity="0.55"
+            stroke="#4B5362"
+            stroke-width="2"
+            stroke-dasharray="10 8"
+        />
+
+        <text
+            x="600"
+            y="392"
+            text-anchor="middle"
+            fill="#89909F"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="16"
+            font-weight="700"
+            letter-spacing="4"
+        >
+            STANDARD CONTENT-SAFE AREA
+        </text>
+
+        <text
+            x="600"
+            y="426"
+            text-anchor="middle"
+            fill="#5F6674"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="13"
+            font-weight="600"
+            letter-spacing="3"
+        >
+            X: 84–1116  •  Y: 120–700
+        </text>
+
+        <text
+            x="600"
+            y="463"
+            text-anchor="middle"
+            fill="#5F6674"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="12"
+            font-weight="500"
+            letter-spacing="2"
+        >
+            REMOVE THIS GUIDE GROUP WHEN BUILDING EACH ACT
+        </text>
+
+    </g>
+</svg>

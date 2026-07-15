@@ -1,0 +1,719 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="1200"
+    height="800"
+    viewBox="0 0 1200 800"
+    role="img"
+    aria-labelledby="title description"
+>
+    <title id="title">
+        The Technical Repertoire — Vincent Castillo Technology Portfolio
+    </title>
+
+    <desc id="description">
+        A cinematic theatrical playbill presenting Vincent Castillo's programming languages,
+        application frameworks, data technologies, cloud platforms, and enterprise tools.
+    </desc>
+
+    <defs>
+
+        <!-- ================================================== -->
+        <!-- BACKGROUND -->
+        <!-- ================================================== -->
+
+        <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#11131A" />
+            <stop offset="55%" stop-color="#0D0F15" />
+            <stop offset="100%" stop-color="#090A0E" />
+        </linearGradient>
+
+        <radialGradient id="centerGlow" cx="50%" cy="42%" r="68%">
+            <stop offset="0%" stop-color="#1B2230" stop-opacity="0.72" />
+            <stop offset="55%" stop-color="#111722" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="#090A0E" stop-opacity="0" />
+        </radialGradient>
+
+        <!-- ================================================== -->
+        <!-- FILM FRAME -->
+        <!-- ================================================== -->
+
+        <linearGradient id="filmStripGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#08090D" />
+            <stop offset="50%" stop-color="#161922" />
+            <stop offset="100%" stop-color="#07080B" />
+        </linearGradient>
+
+        <linearGradient
+            id="burgundyRailGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#160003" />
+            <stop offset="50%" stop-color="#230006" />
+            <stop offset="100%" stop-color="#160003" />
+        </linearGradient>
+
+        <rect
+            id="sprocketHole"
+            x="0"
+            y="0"
+            width="28"
+            height="16"
+            rx="4"
+        />
+
+        <!-- ================================================== -->
+        <!-- ACCENT GRADIENTS -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="goldGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#98701E" />
+            <stop offset="30%" stop-color="#D7AE43" />
+            <stop offset="50%" stop-color="#F4DE82" />
+            <stop offset="70%" stop-color="#D7AE43" />
+            <stop offset="100%" stop-color="#98701E" />
+        </linearGradient>
+
+        <linearGradient id="burgundyGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#4A0A16" />
+            <stop offset="50%" stop-color="#B15164" />
+            <stop offset="100%" stop-color="#4A0A16" />
+        </linearGradient>
+
+        <linearGradient id="cyanGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#146B82" />
+            <stop offset="50%" stop-color="#4ED8F0" />
+            <stop offset="100%" stop-color="#146B82" />
+        </linearGradient>
+
+        <linearGradient id="violetGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#56457A" />
+            <stop offset="50%" stop-color="#B9A4F5" />
+            <stop offset="100%" stop-color="#56457A" />
+        </linearGradient>
+
+        <linearGradient id="steelBlueGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3F6078" />
+            <stop offset="50%" stop-color="#8FB7D0" />
+            <stop offset="100%" stop-color="#3F6078" />
+        </linearGradient>
+
+        <linearGradient id="rowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#171B25" />
+            <stop offset="100%" stop-color="#11141C" />
+        </linearGradient>
+
+        <linearGradient id="burgundyBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#26171E" />
+            <stop offset="100%" stop-color="#1B1217" />
+        </linearGradient>
+
+        <linearGradient id="violetBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#211D2F" />
+            <stop offset="100%" stop-color="#171420" />
+        </linearGradient>
+
+        <linearGradient id="cyanBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#14252C" />
+            <stop offset="100%" stop-color="#101B20" />
+        </linearGradient>
+
+        <linearGradient id="steelBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#18232C" />
+            <stop offset="100%" stop-color="#121A21" />
+        </linearGradient>
+
+        <!-- ================================================== -->
+        <!-- EFFECTS -->
+        <!-- ================================================== -->
+
+        <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+
+            <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <filter id="rowShadow" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow
+                dx="0"
+                dy="7"
+                stdDeviation="9"
+                flood-color="#000000"
+                flood-opacity="0.5"
+            />
+        </filter>
+
+        <filter id="frameShadow" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow
+                dx="0"
+                dy="8"
+                stdDeviation="10"
+                flood-color="#000000"
+                flood-opacity="0.62"
+            />
+        </filter>
+
+    </defs>
+
+    <!-- ====================================================== -->
+    <!-- BACKGROUND -->
+    <!-- ====================================================== -->
+
+    <rect width="1200" height="800" fill="url(#backgroundGradient)" />
+    <rect width="1200" height="800" fill="url(#centerGlow)" />
+
+    <!-- ====================================================== -->
+    <!-- TOP FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+        <rect
+            x="0"
+            y="0"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="44"
+            width="1200"
+            height="6"
+            fill="url(#burgundyRailGradient)"
+        />
+    </g>
+
+    <g fill="#343946" stroke="#636A79" stroke-width="1.5">
+        <use href="#sprocketHole" x="18" y="17" />
+        <use href="#sprocketHole" x="76" y="17" />
+        <use href="#sprocketHole" x="134" y="17" />
+        <use href="#sprocketHole" x="192" y="17" />
+        <use href="#sprocketHole" x="250" y="17" />
+        <use href="#sprocketHole" x="308" y="17" />
+        <use href="#sprocketHole" x="366" y="17" />
+        <use href="#sprocketHole" x="424" y="17" />
+        <use href="#sprocketHole" x="482" y="17" />
+        <use href="#sprocketHole" x="540" y="17" />
+        <use href="#sprocketHole" x="598" y="17" />
+        <use href="#sprocketHole" x="656" y="17" />
+        <use href="#sprocketHole" x="714" y="17" />
+        <use href="#sprocketHole" x="772" y="17" />
+        <use href="#sprocketHole" x="830" y="17" />
+        <use href="#sprocketHole" x="888" y="17" />
+        <use href="#sprocketHole" x="946" y="17" />
+        <use href="#sprocketHole" x="1004" y="17" />
+        <use href="#sprocketHole" x="1062" y="17" />
+        <use href="#sprocketHole" x="1120" y="17" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- BOTTOM FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="6"
+            fill="url(#burgundyRailGradient)"
+        />
+    </g>
+
+    <g fill="#343946" stroke="#636A79" stroke-width="1.5">
+        <use href="#sprocketHole" x="18" y="767" />
+        <use href="#sprocketHole" x="76" y="767" />
+        <use href="#sprocketHole" x="134" y="767" />
+        <use href="#sprocketHole" x="192" y="767" />
+        <use href="#sprocketHole" x="250" y="767" />
+        <use href="#sprocketHole" x="308" y="767" />
+        <use href="#sprocketHole" x="366" y="767" />
+        <use href="#sprocketHole" x="424" y="767" />
+        <use href="#sprocketHole" x="482" y="767" />
+        <use href="#sprocketHole" x="540" y="767" />
+        <use href="#sprocketHole" x="598" y="767" />
+        <use href="#sprocketHole" x="656" y="767" />
+        <use href="#sprocketHole" x="714" y="767" />
+        <use href="#sprocketHole" x="772" y="767" />
+        <use href="#sprocketHole" x="830" y="767" />
+        <use href="#sprocketHole" x="888" y="767" />
+        <use href="#sprocketHole" x="946" y="767" />
+        <use href="#sprocketHole" x="1004" y="767" />
+        <use href="#sprocketHole" x="1062" y="767" />
+        <use href="#sprocketHole" x="1120" y="767" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- STANDARDIZED CINEMA STAGE -->
+    <!-- ====================================================== -->
+
+    <rect
+        x="34"
+        y="70"
+        width="1132"
+        height="680"
+        rx="10"
+        fill="none"
+        stroke="#292E3A"
+        stroke-width="3"
+    />
+
+    <rect
+        x="52"
+        y="88"
+        width="1096"
+        height="644"
+        rx="6"
+        fill="none"
+        stroke="#1C202A"
+        stroke-width="2"
+    />
+
+    <rect
+        x="64"
+        y="100"
+        width="1072"
+        height="620"
+        rx="4"
+        fill="none"
+        stroke="url(#goldFrameGradient)"
+        stroke-width="1.5"
+        opacity="0.48"
+    />
+
+    <!-- ====================================================== -->
+    <!-- SECTION TITLE -->
+    <!-- ====================================================== -->
+
+    <text
+        x="600"
+        y="125"
+        text-anchor="middle"
+        fill="#A7ACBA"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="13"
+        font-weight="600"
+        letter-spacing="7"
+    >
+        ACT III
+    </text>
+
+    <text
+        x="600"
+        y="164"
+        text-anchor="middle"
+        fill="url(#goldGradient)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="31"
+        font-weight="700"
+        letter-spacing="5"
+    >
+        THE TECHNICAL REPERTOIRE
+    </text>
+
+    <text
+        x="600"
+        y="193"
+        text-anchor="middle"
+        fill="#D7D9E0"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="500"
+        letter-spacing="3.4"
+    >
+        LANGUAGES • FRAMEWORKS • PLATFORMS • ENGINEERING TOOLS
+    </text>
+
+    <g fill="none" stroke="#4B5260" stroke-width="2">
+        <path d="M445 216 H568" />
+        <path d="M632 216 H755" />
+    </g>
+
+    <polygon
+        points="600,208 608,216 600,224 592,216"
+        fill="#C9A84E"
+        opacity="0.85"
+    />
+
+    <!-- ====================================================== -->
+    <!-- ROW ONE — THE ENGINEERING ENSEMBLE -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#rowShadow)">
+        <rect
+            x="84"
+            y="238"
+            width="1032"
+            height="108"
+            rx="10"
+            fill="url(#rowGradient)"
+            stroke="#56313A"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="238"
+            width="10"
+            height="108"
+            rx="5"
+            fill="url(#burgundyGradient)"
+        />
+    </g>
+
+    <g
+        transform="translate(126 271) scale(0.75)"
+        stroke="#D07A89"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-4 -20 L-22 0 L-4 20" />
+        <path d="M4 -20 L22 0 L4 20" />
+        <path d="M-6 24 L7 -24" />
+    </g>
+
+    <text
+        x="164"
+        y="264"
+        fill="#D07A89"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="18"
+        font-weight="700"
+        letter-spacing="1.6"
+    >
+        THE ENGINEERING ENSEMBLE
+    </text>
+
+    <text
+        x="164"
+        y="286"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="9.5"
+        font-weight="600"
+        letter-spacing="1.6"
+    >
+        CORE LANGUAGES &amp; APPLICATION FRAMEWORKS
+    </text>
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10.5"
+        font-weight="700"
+        letter-spacing="0.8"
+    >
+        <rect x="122" y="300" width="178" height="30" rx="5" fill="url(#burgundyBadge)" />
+        <text x="211" y="320" text-anchor="middle" fill="#E68B9B">PYTHON</text>
+
+        <rect x="314" y="300" width="178" height="30" rx="5" fill="url(#burgundyBadge)" />
+        <text x="403" y="320" text-anchor="middle" fill="#E68B9B">SQL</text>
+
+        <rect x="506" y="300" width="178" height="30" rx="5" fill="url(#burgundyBadge)" />
+        <text x="595" y="320" text-anchor="middle" fill="#E68B9B">JAVASCRIPT</text>
+
+        <rect x="698" y="300" width="178" height="30" rx="5" fill="url(#burgundyBadge)" />
+        <text x="787" y="320" text-anchor="middle" fill="#E68B9B">REACT</text>
+
+        <rect x="890" y="300" width="178" height="30" rx="5" fill="url(#burgundyBadge)" />
+        <text x="979" y="320" text-anchor="middle" fill="#E68B9B">FASTAPI</text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- ROW TWO — DATA & ANALYTICS -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#rowShadow)">
+        <rect
+            x="84"
+            y="358"
+            width="1032"
+            height="108"
+            rx="10"
+            fill="url(#rowGradient)"
+            stroke="#594B79"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="358"
+            width="10"
+            height="108"
+            rx="5"
+            fill="url(#violetGradient)"
+        />
+    </g>
+
+    <g
+        transform="translate(126 391) scale(0.75)"
+        stroke="#B9A4F5"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <circle cx="0" cy="0" r="7" fill="#B9A4F5" />
+        <circle cx="-20" cy="-16" r="5" />
+        <circle cx="20" cy="-16" r="5" />
+        <circle cx="-20" cy="18" r="5" />
+        <circle cx="20" cy="18" r="5" />
+        <path d="M-6 -5 L-16 -13" />
+        <path d="M6 -5 L16 -13" />
+        <path d="M-6 5 L-16 15" />
+        <path d="M6 5 L16 15" />
+    </g>
+
+    <text
+        x="164"
+        y="384"
+        fill="#C7B7FA"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="18"
+        font-weight="700"
+        letter-spacing="1.6"
+    >
+        DATA &amp; ANALYTICS
+    </text>
+
+    <text
+        x="164"
+        y="406"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="9.5"
+        font-weight="600"
+        letter-spacing="1.6"
+    >
+        PIPELINES, DATABASES &amp; BUSINESS INTELLIGENCE
+    </text>
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10.5"
+        font-weight="700"
+        letter-spacing="0.8"
+    >
+        <rect x="122" y="420" width="178" height="30" rx="5" fill="url(#violetBadge)" />
+        <text x="211" y="440" text-anchor="middle" fill="#C7B7FA">PANDAS</text>
+
+        <rect x="314" y="420" width="178" height="30" rx="5" fill="url(#violetBadge)" />
+        <text x="403" y="440" text-anchor="middle" fill="#C7B7FA">ETL</text>
+
+        <rect x="506" y="420" width="178" height="30" rx="5" fill="url(#violetBadge)" />
+        <text x="595" y="440" text-anchor="middle" fill="#C7B7FA">DATABASES</text>
+
+        <rect x="698" y="420" width="178" height="30" rx="5" fill="url(#violetBadge)" />
+        <text x="787" y="440" text-anchor="middle" fill="#C7B7FA">POWER BI</text>
+
+        <rect x="890" y="420" width="178" height="30" rx="5" fill="url(#violetBadge)" />
+        <text x="979" y="440" text-anchor="middle" fill="#C7B7FA">TABLEAU</text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- ROW THREE — DELIVERY & INFRASTRUCTURE -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#rowShadow)">
+        <rect
+            x="84"
+            y="478"
+            width="1032"
+            height="108"
+            rx="10"
+            fill="url(#rowGradient)"
+            stroke="#2C5360"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="478"
+            width="10"
+            height="108"
+            rx="5"
+            fill="url(#cyanGradient)"
+        />
+    </g>
+
+    <g
+        transform="translate(126 511) scale(0.75)"
+        stroke="#4ED8F0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <circle cx="-20" cy="0" r="6" />
+        <circle cx="0" cy="-16" r="6" />
+        <circle cx="20" cy="0" r="6" />
+        <circle cx="0" cy="18" r="6" />
+        <path d="M-14 -3 L-5 -12" />
+        <path d="M5 -12 L14 -3" />
+        <path d="M14 4 L5 14" />
+        <path d="M-5 14 L-14 4" />
+    </g>
+
+    <text
+        x="164"
+        y="504"
+        fill="#7CE8F6"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="18"
+        font-weight="700"
+        letter-spacing="1.6"
+    >
+        DELIVERY &amp; INFRASTRUCTURE
+    </text>
+
+    <text
+        x="164"
+        y="526"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="9.5"
+        font-weight="600"
+        letter-spacing="1.6"
+    >
+        SOURCE CONTROL, QUALITY, CLOUD &amp; DEPLOYMENT
+    </text>
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10.5"
+        font-weight="700"
+        letter-spacing="0.8"
+    >
+        <rect x="122" y="540" width="178" height="30" rx="5" fill="url(#cyanBadge)" />
+        <text x="211" y="560" text-anchor="middle" fill="#72E4F4">GIT</text>
+
+        <rect x="314" y="540" width="178" height="30" rx="5" fill="url(#cyanBadge)" />
+        <text x="403" y="560" text-anchor="middle" fill="#72E4F4">GITHUB</text>
+
+        <rect x="506" y="540" width="178" height="30" rx="5" fill="url(#cyanBadge)" />
+        <text x="595" y="560" text-anchor="middle" fill="#72E4F4">CI / CD</text>
+
+        <rect x="698" y="540" width="178" height="30" rx="5" fill="url(#cyanBadge)" />
+        <text x="787" y="560" text-anchor="middle" fill="#72E4F4">AZURE</text>
+
+        <rect x="890" y="540" width="178" height="30" rx="5" fill="url(#cyanBadge)" />
+        <text x="979" y="560" text-anchor="middle" fill="#72E4F4">TESTING</text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- ROW FOUR — ENTERPRISE SYSTEMS -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#rowShadow)">
+        <rect
+            x="84"
+            y="598"
+            width="1032"
+            height="108"
+            rx="10"
+            fill="url(#rowGradient)"
+            stroke="#415C70"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="598"
+            width="10"
+            height="108"
+            rx="5"
+            fill="url(#steelBlueGradient)"
+        />
+    </g>
+
+    <g
+        transform="translate(126 631) scale(0.75)"
+        stroke="#8FB7D0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-20 20 H20" />
+        <path d="M-14 20 V-10 H14 V20" />
+        <path d="M-20 -10 H20 L0 -24 Z" />
+        <path d="M-7 -3 V5" />
+        <path d="M0 -3 V5" />
+        <path d="M7 -3 V5" />
+        <path d="M-7 10 V17" />
+        <path d="M0 10 V17" />
+        <path d="M7 10 V17" />
+    </g>
+
+    <text
+        x="164"
+        y="624"
+        fill="#A8C9DD"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="18"
+        font-weight="700"
+        letter-spacing="1.6"
+    >
+        ENTERPRISE SYSTEMS
+    </text>
+
+    <text
+        x="164"
+        y="646"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="9.5"
+        font-weight="600"
+        letter-spacing="1.6"
+    >
+        WORKFLOW, GOVERNANCE &amp; OPERATIONAL PLATFORMS
+    </text>
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10"
+        font-weight="700"
+        letter-spacing="0.7"
+    >
+        <rect x="122" y="660" width="178" height="30" rx="5" fill="url(#steelBadge)" />
+        <text x="211" y="680" text-anchor="middle" fill="#A8C9DD">JIRA</text>
+
+        <rect x="314" y="660" width="178" height="30" rx="5" fill="url(#steelBadge)" />
+        <text x="403" y="680" text-anchor="middle" fill="#A8C9DD">CONFLUENCE</text>
+
+        <rect x="506" y="660" width="178" height="30" rx="5" fill="url(#steelBadge)" />
+        <text x="595" y="680" text-anchor="middle" fill="#A8C9DD">SERVICENOW</text>
+
+        <rect x="698" y="660" width="178" height="30" rx="5" fill="url(#steelBadge)" />
+        <text x="787" y="680" text-anchor="middle" fill="#A8C9DD">SDLC</text>
+
+        <rect x="890" y="660" width="178" height="30" rx="5" fill="url(#steelBadge)" />
+        <text x="979" y="680" text-anchor="middle" fill="#A8C9DD">AUTOMATION</text>
+    </g>
+
+</svg>

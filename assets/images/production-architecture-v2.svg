@@ -1,0 +1,1117 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="1200"
+    height="800"
+    viewBox="0 0 1200 800"
+    role="img"
+    aria-labelledby="title description"
+>
+    <title id="title">
+        Production Architecture — Vincent Castillo Engineering Capabilities
+    </title>
+
+    <desc id="description">
+        A cinematic studio control architecture presenting Vincent Castillo's
+        application engineering, software delivery, data engineering, and
+        enterprise technology capabilities.
+    </desc>
+
+    <defs>
+
+        <!-- ================================================== -->
+        <!-- BACKGROUND -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="backgroundGradient"
+            x1="0%"
+            y1="0%"
+            x2="0%"
+            y2="100%"
+        >
+            <stop offset="0%" stop-color="#11131A" />
+            <stop offset="55%" stop-color="#0D0F15" />
+            <stop offset="100%" stop-color="#090A0E" />
+        </linearGradient>
+
+        <radialGradient
+            id="centerGlow"
+            cx="50%"
+            cy="44%"
+            r="70%"
+        >
+            <stop
+                offset="0%"
+                stop-color="#1C2330"
+                stop-opacity="0.70"
+            />
+
+            <stop
+                offset="58%"
+                stop-color="#111722"
+                stop-opacity="0.20"
+            />
+
+            <stop
+                offset="100%"
+                stop-color="#090A0E"
+                stop-opacity="0"
+            />
+        </radialGradient>
+
+        <!-- ================================================== -->
+        <!-- FILM FRAME -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="filmStripGradient"
+            x1="0%"
+            y1="0%"
+            x2="0%"
+            y2="100%"
+        >
+            <stop offset="0%" stop-color="#08090D" />
+            <stop offset="50%" stop-color="#161922" />
+            <stop offset="100%" stop-color="#07080B" />
+        </linearGradient>
+
+        <linearGradient
+            id="burgundyRailGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#160003" />
+            <stop offset="50%" stop-color="#230006" />
+            <stop offset="100%" stop-color="#160003" />
+        </linearGradient>
+
+        <rect
+            id="sprocketHole"
+            x="0"
+            y="0"
+            width="28"
+            height="16"
+            rx="4"
+        />
+
+        <!-- ================================================== -->
+        <!-- CARD AND ACCENT GRADIENTS -->
+        <!-- ================================================== -->
+
+        <linearGradient
+            id="cardGradient"
+            x1="0%"
+            y1="0%"
+            x2="0%"
+            y2="100%"
+        >
+            <stop offset="0%" stop-color="#171B25" />
+            <stop offset="100%" stop-color="#11141C" />
+        </linearGradient>
+
+        <linearGradient
+            id="burgundyGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#4A0A16" />
+            <stop offset="50%" stop-color="#B15164" />
+            <stop offset="100%" stop-color="#4A0A16" />
+        </linearGradient>
+
+        <linearGradient
+            id="cyanGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#146B82" />
+            <stop offset="50%" stop-color="#4ED8F0" />
+            <stop offset="100%" stop-color="#146B82" />
+        </linearGradient>
+
+        <linearGradient
+            id="violetGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#56457A" />
+            <stop offset="50%" stop-color="#B9A4F5" />
+            <stop offset="100%" stop-color="#56457A" />
+        </linearGradient>
+
+        <linearGradient
+            id="steelBlueGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#3F6078" />
+            <stop offset="50%" stop-color="#8FB7D0" />
+            <stop offset="100%" stop-color="#3F6078" />
+        </linearGradient>
+
+        <linearGradient
+            id="goldGradient"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="0%"
+        >
+            <stop offset="0%" stop-color="#98701E" />
+            <stop offset="30%" stop-color="#D7AE43" />
+            <stop offset="50%" stop-color="#F4DE82" />
+            <stop offset="70%" stop-color="#D7AE43" />
+            <stop offset="100%" stop-color="#98701E" />
+        </linearGradient>
+
+        <!-- ================================================== -->
+        <!-- EFFECTS -->
+        <!-- ================================================== -->
+
+        <filter
+            id="softGlow"
+            x="-40%"
+            y="-40%"
+            width="180%"
+            height="180%"
+        >
+            <feGaussianBlur
+                stdDeviation="4"
+                result="blur"
+            />
+
+            <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+            </feMerge>
+        </filter>
+
+        <filter
+            id="cardShadow"
+            x="-20%"
+            y="-20%"
+            width="140%"
+            height="150%"
+        >
+            <feDropShadow
+                dx="0"
+                dy="8"
+                stdDeviation="10"
+                flood-color="#000000"
+                flood-opacity="0.58"
+            />
+        </filter>
+
+        <filter
+            id="frameShadow"
+            x="-20%"
+            y="-20%"
+            width="140%"
+            height="150%"
+        >
+            <feDropShadow
+                dx="0"
+                dy="8"
+                stdDeviation="10"
+                flood-color="#000000"
+                flood-opacity="0.62"
+            />
+        </filter>
+
+    </defs>
+
+    <!-- ====================================================== -->
+    <!-- BACKGROUND -->
+    <!-- ====================================================== -->
+
+    <rect
+        width="1200"
+        height="800"
+        fill="url(#backgroundGradient)"
+    />
+
+    <rect
+        width="1200"
+        height="800"
+        fill="url(#centerGlow)"
+    />
+
+    <!-- ====================================================== -->
+    <!-- TOP FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+
+        <rect
+            x="0"
+            y="0"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="44"
+            width="1200"
+            height="6"
+            fill="url(#burgundyRailGradient)"
+        />
+
+    </g>
+
+    <g
+        fill="#343946"
+        stroke="#636A79"
+        stroke-width="1.5"
+    >
+        <use href="#sprocketHole" x="18" y="17" />
+        <use href="#sprocketHole" x="76" y="17" />
+        <use href="#sprocketHole" x="134" y="17" />
+        <use href="#sprocketHole" x="192" y="17" />
+        <use href="#sprocketHole" x="250" y="17" />
+        <use href="#sprocketHole" x="308" y="17" />
+        <use href="#sprocketHole" x="366" y="17" />
+        <use href="#sprocketHole" x="424" y="17" />
+        <use href="#sprocketHole" x="482" y="17" />
+        <use href="#sprocketHole" x="540" y="17" />
+        <use href="#sprocketHole" x="598" y="17" />
+        <use href="#sprocketHole" x="656" y="17" />
+        <use href="#sprocketHole" x="714" y="17" />
+        <use href="#sprocketHole" x="772" y="17" />
+        <use href="#sprocketHole" x="830" y="17" />
+        <use href="#sprocketHole" x="888" y="17" />
+        <use href="#sprocketHole" x="946" y="17" />
+        <use href="#sprocketHole" x="1004" y="17" />
+        <use href="#sprocketHole" x="1062" y="17" />
+        <use href="#sprocketHole" x="1120" y="17" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- BOTTOM FILM STRIP -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#frameShadow)">
+
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="50"
+            fill="url(#filmStripGradient)"
+        />
+
+        <rect
+            x="0"
+            y="750"
+            width="1200"
+            height="6"
+            fill="url(#burgundyRailGradient)"
+        />
+
+    </g>
+
+    <g
+        fill="#343946"
+        stroke="#636A79"
+        stroke-width="1.5"
+    >
+        <use href="#sprocketHole" x="18" y="767" />
+        <use href="#sprocketHole" x="76" y="767" />
+        <use href="#sprocketHole" x="134" y="767" />
+        <use href="#sprocketHole" x="192" y="767" />
+        <use href="#sprocketHole" x="250" y="767" />
+        <use href="#sprocketHole" x="308" y="767" />
+        <use href="#sprocketHole" x="366" y="767" />
+        <use href="#sprocketHole" x="424" y="767" />
+        <use href="#sprocketHole" x="482" y="767" />
+        <use href="#sprocketHole" x="540" y="767" />
+        <use href="#sprocketHole" x="598" y="767" />
+        <use href="#sprocketHole" x="656" y="767" />
+        <use href="#sprocketHole" x="714" y="767" />
+        <use href="#sprocketHole" x="772" y="767" />
+        <use href="#sprocketHole" x="830" y="767" />
+        <use href="#sprocketHole" x="888" y="767" />
+        <use href="#sprocketHole" x="946" y="767" />
+        <use href="#sprocketHole" x="1004" y="767" />
+        <use href="#sprocketHole" x="1062" y="767" />
+        <use href="#sprocketHole" x="1120" y="767" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- STANDARDIZED CINEMA STAGE -->
+    <!-- ====================================================== -->
+
+    <rect
+        x="34"
+        y="70"
+        width="1132"
+        height="680"
+        rx="10"
+        fill="none"
+        stroke="#292E3A"
+        stroke-width="3"
+    />
+
+    <rect
+        x="52"
+        y="88"
+        width="1096"
+        height="644"
+        rx="6"
+        fill="none"
+        stroke="#1C202A"
+        stroke-width="2"
+    />
+
+    <rect
+        x="64"
+        y="100"
+        width="1072"
+        height="620"
+        rx="4"
+        fill="none"
+        stroke="url(#goldFrameGradient)"
+        stroke-width="1.5"
+        opacity="0.48"
+    />
+
+    <!-- ====================================================== -->
+    <!-- SECTION TITLE -->
+    <!-- ====================================================== -->
+
+    <text
+        x="600"
+        y="125"
+        text-anchor="middle"
+        fill="#A7ACBA"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="13"
+        font-weight="600"
+        letter-spacing="7"
+    >
+        ACT II
+    </text>
+
+    <text
+        x="600"
+        y="164"
+        text-anchor="middle"
+        fill="url(#goldGradient)"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="31"
+        font-weight="700"
+        letter-spacing="5"
+    >
+        PRODUCTION ARCHITECTURE
+    </text>
+
+    <text
+        x="600"
+        y="193"
+        text-anchor="middle"
+        fill="#D7D9E0"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="12"
+        font-weight="500"
+        letter-spacing="3.4"
+    >
+        CORE COMPETENCIES &amp; STUDIO TOOLSETS
+    </text>
+
+    <g
+        fill="none"
+        stroke="#4B5260"
+        stroke-width="2"
+    >
+        <path d="M445 216 H568" />
+        <path d="M632 216 H755" />
+    </g>
+
+    <polygon
+        points="600,208 608,216 600,224 592,216"
+        fill="#C9A84E"
+        opacity="0.85"
+    />
+
+    <!-- ====================================================== -->
+    <!-- CONNECTING ARCHITECTURE -->
+    <!-- ====================================================== -->
+
+    <g
+        fill="none"
+        stroke="#283746"
+        stroke-width="3"
+        opacity="0.95"
+    >
+        <path d="M600 224 V246" />
+        <path d="M300 246 H900" />
+        <path d="M300 246 V262" />
+        <path d="M900 246 V262" />
+
+        <path d="M600 246 V489" />
+        <path d="M300 489 H900" />
+        <path d="M300 489 V505" />
+        <path d="M900 489 V505" />
+    </g>
+
+    <g filter="url(#softGlow)">
+        <circle cx="600" cy="246" r="7" fill="#4ED8F0" />
+        <circle cx="300" cy="246" r="6" fill="#B15164" />
+        <circle cx="900" cy="246" r="6" fill="#8FB7D0" />
+
+        <circle cx="600" cy="489" r="7" fill="#C9A84E" />
+        <circle cx="300" cy="489" r="6" fill="#B9A4F5" />
+        <circle cx="900" cy="489" r="6" fill="#8FB7D0" />
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD ONE — THE ENGINEERING CAST -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="84"
+            y="262"
+            width="500"
+            height="210"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#56313A"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="262"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#burgundyGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(130 309) scale(0.88)"
+        stroke="#D07A89"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-22 -10 Q0 -28 22 -10" />
+        <path d="M-22 -10 Q-18 16 0 22 Q18 16 22 -10" />
+        <circle cx="-9" cy="-3" r="3" fill="#D07A89" />
+        <circle cx="9" cy="-3" r="3" fill="#D07A89" />
+        <path d="M-10 10 Q0 17 10 10" />
+    </g>
+
+    <text
+        x="176"
+        y="307"
+        fill="#D07A89"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="21"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        THE ENGINEERING CAST
+    </text>
+
+    <text
+        x="176"
+        y="332"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="11"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        APPLICATION &amp; API DEVELOPMENT
+    </text>
+
+    <line
+        x1="122"
+        y1="351"
+        x2="546"
+        y2="351"
+        stroke="#4D3038"
+        stroke-width="2"
+    />
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="700"
+    >
+        <rect
+            x="122"
+            y="370"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#211820"
+        />
+
+        <text
+            x="216"
+            y="394"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            PYTHON + SQL
+        </text>
+
+        <rect
+            x="330"
+            y="370"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#211820"
+        />
+
+        <text
+            x="438"
+            y="394"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            JAVASCRIPT
+        </text>
+
+        <rect
+            x="122"
+            y="417"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#211820"
+        />
+
+        <text
+            x="216"
+            y="441"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            REACT
+        </text>
+
+        <rect
+            x="330"
+            y="417"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#211820"
+        />
+
+        <text
+            x="438"
+            y="441"
+            text-anchor="middle"
+            fill="#E68B9B"
+            letter-spacing="2"
+        >
+            FASTAPI + REST
+        </text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD TWO — BEHIND THE SCENES -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="616"
+            y="262"
+            width="500"
+            height="210"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#2C5360"
+            stroke-width="2"
+        />
+
+        <rect
+            x="616"
+            y="262"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#cyanGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(662 309) scale(0.88)"
+        stroke="#4ED8F0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <rect x="-22" y="-4" width="44" height="27" rx="3" />
+        <path d="M-22 -4 L-16 -20 H28 L22 -4 Z" />
+        <path d="M-12 -20 L-2 -4" />
+        <path d="M2 -20 L12 -4" />
+        <path d="M16 -20 L26 -5" />
+    </g>
+
+    <text
+        x="708"
+        y="307"
+        fill="#7CE8F6"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="21"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        BEHIND THE SCENES
+    </text>
+
+    <text
+        x="708"
+        y="332"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="11"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        DELIVERY, QUALITY &amp; ENGINEERING PROCESS
+    </text>
+
+    <line
+        x1="654"
+        y1="351"
+        x2="1078"
+        y2="351"
+        stroke="#31505A"
+        stroke-width="2"
+    />
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="700"
+    >
+        <rect
+            x="654"
+            y="370"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#14232A"
+        />
+
+        <text
+            x="748"
+            y="394"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            GIT + GITHUB
+        </text>
+
+        <rect
+            x="862"
+            y="370"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#14232A"
+        />
+
+        <text
+            x="970"
+            y="394"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            TESTING
+        </text>
+
+        <rect
+            x="654"
+            y="417"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#14232A"
+        />
+
+        <text
+            x="748"
+            y="441"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            CI / CD
+        </text>
+
+        <rect
+            x="862"
+            y="417"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#14232A"
+        />
+
+        <text
+            x="970"
+            y="441"
+            text-anchor="middle"
+            fill="#72E4F4"
+            letter-spacing="2"
+        >
+            SDLC + DOCS
+        </text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD THREE — THE DATA STUDIO -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="84"
+            y="505"
+            width="500"
+            height="210"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#594B79"
+            stroke-width="2"
+        />
+
+        <rect
+            x="84"
+            y="505"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#violetGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(130 552) scale(0.88)"
+        stroke="#B9A4F5"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <ellipse cx="0" cy="-15" rx="20" ry="8" />
+        <path d="M-20 -15 V14" />
+        <path d="M20 -15 V14" />
+        <ellipse cx="0" cy="14" rx="20" ry="8" />
+        <path d="M-20 0 Q0 12 20 0" />
+    </g>
+
+    <text
+        x="176"
+        y="550"
+        fill="#C7B7FA"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="21"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        THE DATA STUDIO
+    </text>
+
+    <text
+        x="176"
+        y="575"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="11"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        DATA ENGINEERING &amp; ANALYTICS
+    </text>
+
+    <line
+        x1="122"
+        y1="594"
+        x2="546"
+        y2="594"
+        stroke="#594B79"
+        stroke-width="2"
+    />
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="700"
+    >
+        <rect
+            x="122"
+            y="613"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#201C2D"
+        />
+
+        <text
+            x="216"
+            y="637"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            PANDAS + ETL
+        </text>
+
+        <rect
+            x="330"
+            y="613"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#201C2D"
+        />
+
+        <text
+            x="438"
+            y="637"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            DATABASES
+        </text>
+
+        <rect
+            x="122"
+            y="660"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#201C2D"
+        />
+
+        <text
+            x="216"
+            y="684"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            POWER BI
+        </text>
+
+        <rect
+            x="330"
+            y="660"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#201C2D"
+        />
+
+        <text
+            x="438"
+            y="684"
+            text-anchor="middle"
+            fill="#C7B7FA"
+            letter-spacing="2"
+        >
+            TABLEAU
+        </text>
+    </g>
+
+    <!-- ====================================================== -->
+    <!-- CARD FOUR — ENTERPRISE PRODUCTION -->
+    <!-- ====================================================== -->
+
+    <g filter="url(#cardShadow)">
+
+        <rect
+            x="616"
+            y="505"
+            width="500"
+            height="210"
+            rx="10"
+            fill="url(#cardGradient)"
+            stroke="#415C70"
+            stroke-width="2"
+        />
+
+        <rect
+            x="616"
+            y="505"
+            width="500"
+            height="7"
+            rx="4"
+            fill="url(#steelBlueGradient)"
+        />
+
+    </g>
+
+    <g
+        transform="translate(662 552) scale(0.88)"
+        stroke="#8FB7D0"
+        fill="none"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        filter="url(#softGlow)"
+    >
+        <path d="M-22 20 H22" />
+        <path d="M-16 20 V-16 H16 V20" />
+        <path d="M-22 -16 H22 L0 -30 Z" />
+        <path d="M-9 -7 V1" />
+        <path d="M0 -7 V1" />
+        <path d="M9 -7 V1" />
+        <path d="M-9 8 V16" />
+        <path d="M0 8 V16" />
+        <path d="M9 8 V16" />
+    </g>
+
+    <text
+        x="708"
+        y="550"
+        fill="#A8C9DD"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="21"
+        font-weight="700"
+        letter-spacing="2"
+    >
+        ENTERPRISE PRODUCTION
+    </text>
+
+    <text
+        x="708"
+        y="575"
+        fill="#9299A8"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="11"
+        font-weight="600"
+        letter-spacing="2"
+    >
+        ENTERPRISE OPERATIONS &amp; AUTOMATION
+    </text>
+
+    <line
+        x1="654"
+        y1="594"
+        x2="1078"
+        y2="594"
+        stroke="#415C70"
+        stroke-width="2"
+    />
+
+    <g
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14"
+        font-weight="700"
+    >
+        <rect
+            x="654"
+            y="613"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#16212B"
+        />
+
+        <text
+            x="748"
+            y="637"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            JIRA
+        </text>
+
+        <rect
+            x="862"
+            y="613"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#16212B"
+        />
+
+        <text
+            x="970"
+            y="637"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            CONFLUENCE
+        </text>
+
+        <rect
+            x="654"
+            y="660"
+            width="188"
+            height="36"
+            rx="5"
+            fill="#16212B"
+        />
+
+        <text
+            x="748"
+            y="684"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            SERVICENOW
+        </text>
+
+        <rect
+            x="862"
+            y="660"
+            width="216"
+            height="36"
+            rx="5"
+            fill="#16212B"
+        />
+
+        <text
+            x="970"
+            y="684"
+            text-anchor="middle"
+            fill="#A8C9DD"
+            letter-spacing="2"
+        >
+            AUTOMATION
+        </text>
+    </g>
+
+</svg>
